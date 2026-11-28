@@ -48,8 +48,8 @@
 }
 
 /* Dark mode: only the tokens change. The header and footer stay charcoal.
-   The homepage (body.landing) keeps its own design in both modes. */
-[data-md-color-scheme="slate"]:not(.landing) {
+   The homepage content keeps its light design (see landing.css). */
+[data-md-color-scheme="slate"] {
   --fl-bg: #1a2026;            /* page background */
   --fl-surface: #232b32;       /* cards, tables, embeds, menus */
   --fl-text: #ece9e2;          /* warm off-white text (13.6:1 on --fl-bg) */
@@ -57,7 +57,7 @@
   --fl-line: #36414a;          /* hairlines and borders */
 }
 
-[data-md-color-scheme="slate"]:not(.landing) .fl-footer {
+[data-md-color-scheme="slate"] .fl-footer {
   border-top: 1px solid var(--fl-line);
 }
 
@@ -656,69 +656,12 @@
 }
 
 /* --------------------------------------------------------------------------
-   Homepage: keep the shared header and footer unaffected by the homepage's
-   own (Spectral) styles, which are in overrides/home.html
+   Homepage: its own styles live in landing.css, scoped to #page-wrapper
    -------------------------------------------------------------------------- */
 
 body.landing .md-main__inner {
   margin-top: 0;
 }
-
-body.landing .md-sidebar--primary {
-  color: var(--md-default-fg-color);
-  letter-spacing: normal;
-}
-
-body.landing[data-md-color-scheme="slate"] .md-sidebar--primary {
-  color: #e0e0e0;
-}
-
-body.landing .md-header,
-body.landing .md-tabs,
-body.landing .fl-footer {
-  font-family: var(--md-text-font-family);
-}
-
-body.landing .md-header *,
-body.landing .fl-footer * {
-  letter-spacing: normal;
-}
-
-body.landing .md-header__title,
-body.landing .md-tabs__link,
-body.landing .fl-footer h2,
-body.landing .fl-footer__logo {
-  letter-spacing: var(--fl-spaced);
-}
-
-body.landing .fl-footer h2,
-body.landing .fl-footer p,
-body.landing .fl-footer ul {
-  margin-bottom: 0.5rem;
-  padding: 0;
-  border: 0;
-  font-size: inherit;
-}
-
-body.landing .fl-footer h2 {
-  font-size: 0.68rem;
-}
-
-body.landing .md-header .md-search__button {
-  height: 1.6rem;
-  padding: 0 1.9rem 0 2.2rem;
-  border-radius: 0.4rem;
-  box-shadow: none;
-  font-size: 0.7rem;
-  font-weight: 400;
-  line-height: 1.6rem;
-  text-transform: none;
-}
-
-body.landing .md-header .md-search__button::after {
-  line-height: normal;
-}
-
 
 /* External documentation link */
 a[href="https://fablabisafjordur.github.io/docs/"]::after {
