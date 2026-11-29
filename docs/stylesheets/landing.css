@@ -20,7 +20,7 @@
 
 	/* Landing */
 
-	body.landing #page-wrapper {
+	#page-wrapper {
 			background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../assets/img/images/fabisabackround.jpg");
 			background-attachment: fixed;
 			background-position: center center;
@@ -29,16 +29,20 @@
 			padding-top: 0;
 		}
 
-		body.is-mobile.landing #page-wrapper {
-			background: none;
-		}
+		/* Phones and tablets: fixed backgrounds are unreliable there, so the
+		   photo scrolls with the banner and the CTA section instead */
+		@media screen and (max-width: 980px), (hover: none) {
+			#page-wrapper {
+				background: none;
+			}
 
-		body.is-mobile.landing #page-wrapper #banner,
-		body.is-mobile.landing #page-wrapper .wrapper.style4 {
-			background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../assets/img/images/fabisabackround.jpg");
-			background-position: center center;
-			background-repeat: no-repeat;
-			background-size: cover;
+			#page-wrapper #banner,
+			#page-wrapper .wrapper.style4 {
+				background-image: linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../assets/img/images/fabisabackround.jpg");
+				background-position: center center;
+				background-repeat: no-repeat;
+				background-size: cover;
+			}
 		}
 
 	/* Banner */
@@ -63,7 +67,6 @@
 
 			#page-wrapper #banner h2 {
 				transform: scale(1);
-				transition: transform 0.5s ease, opacity 0.5s ease;
 				display: inline-block;
 				font-size: 1.75em;
 				opacity: 1;
@@ -73,8 +76,6 @@
 			}
 
 				#page-wrapper #banner h2:before, #page-wrapper #banner h2:after {
-					transition: width 0.85s ease;
-					transition-delay: 0.25s;
 					background: #fff;
 					content: '';
 					display: block;
@@ -94,8 +95,6 @@
 				}
 
 			#page-wrapper #banner .more {
-				transition: transform 0.75s ease, opacity 0.75s ease;
-				transition-delay: 3.5s;
 				transform: translateY(0);
 				border: none;
 				bottom: 0;
@@ -132,8 +131,6 @@
 
 			#page-wrapper #banner:after {
 				pointer-events: none;
-				transition: opacity 3s ease-in-out;
-				transition-delay: 0.3s;
 				content: '';
 				background: var(--fl-charcoal);
 				display: block;
@@ -165,43 +162,42 @@
 					}
 			}
 
-		body.is-preload #page-wrapper #banner h2 {
-			transform: scale(0.95);
-			opacity: 0;
+		/* Entrance animation. It starts on first paint, and is skipped for
+		   visitors who ask for reduced motion. Each keyframe only sets the
+		   starting state; the end state is the normal style above. */
+		@keyframes fl-banner-title {
+			from { opacity: 0; transform: scale(0.95); }
 		}
 
-			body.is-preload #page-wrapper #banner h2:before, body.is-preload #page-wrapper #banner h2:after {
-				width: 0;
+		@keyframes fl-banner-line {
+			from { width: 0; }
+		}
+
+		@keyframes fl-banner-more {
+			from { opacity: 0; transform: translateY(8.5em); }
+		}
+
+		@keyframes fl-banner-overlay {
+			from { opacity: 1; }
+		}
+
+		@media (prefers-reduced-motion: no-preference) {
+			#page-wrapper #banner h2 {
+				animation: fl-banner-title 0.5s ease both;
 			}
 
-		body.is-preload #page-wrapper #banner .more {
-			transform: translateY(8.5em);
-			opacity: 0;
-		}
-
-		body.is-preload #page-wrapper #banner:after {
-			opacity: 1;
-		}
-
-	/* Page Wrapper + Menu */
-
-	#page-wrapper {
-			transition: opacity 0.5s ease;
-			opacity: 1;
-			padding-top: 3em;
-		}
-
-			#page-wrapper:before {
-				background: rgba(0, 0, 0, 0);
-				content: '';
-				display: none;
-				height: 100%;
-				left: 0;
-				position: fixed;
-				top: 0;
-				width: 100%;
-				z-index: 10001;
+			#page-wrapper #banner h2:before, #page-wrapper #banner h2:after {
+				animation: fl-banner-line 0.85s ease 0.25s both;
 			}
+
+			#page-wrapper #banner .more {
+				animation: fl-banner-more 0.75s ease 3.5s both;
+			}
+
+			#page-wrapper #banner:after {
+				animation: fl-banner-overlay 3s ease-in-out 0.3s both;
+			}
+		}
 
 	/* Wrapper */
 
@@ -700,11 +696,6 @@
 			background: var(--fl-charcoal);
 		}
 
-			body.is-preload #page-wrapper *, body.is-preload #page-wrapper *:before, body.is-preload #page-wrapper *:after {
-				animation: none !important;
-				transition: none !important;
-			}
-
 		#page-wrapper {
 			color: #AAA;
 			font-family: "Open Sans", Helvetica, sans-serif;
@@ -909,4 +900,18 @@
   justify-content: center;
   align-items: center;
   height: 100%;
+}
+
+/* Homepage layout outside the wrapper (this file only loads on the homepage) */
+
+.md-main__inner {
+	margin-top: 0;
+}
+
+/* "Lærðu meira!" scrolls smoothly to the first section */
+
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
 }

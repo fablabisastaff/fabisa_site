@@ -655,13 +655,6 @@
   font-size: 0.65rem;
 }
 
-/* --------------------------------------------------------------------------
-   Homepage: its own styles live in landing.css, scoped to #page-wrapper
-   -------------------------------------------------------------------------- */
-
-body.landing .md-main__inner {
-  margin-top: 0;
-}
 
 /* External documentation link */
 a[href="https://fablabisafjordur.github.io/docs/"]::after {

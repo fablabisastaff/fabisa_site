@@ -23,7 +23,6 @@
 
 {% block tabs %}
   {{ super() }}
-<script>document.body.classList.add("landing", "is-preload")</script>
 
 
     <!-- Page Wrapper -->
@@ -39,7 +38,7 @@
                 <li><a href="dagatal" class="button primary">Byrjum hér!</a></li>
               </ul>
             </div>
-            <a href="#one" class="more scrolly">Lærðu meira!</a>
+            <a href="#one" class="more">Lærðu meira!</a>
           </section>
   
 
@@ -168,9 +167,4 @@
   
 
       </div>
-  
-    <!-- Scripts (homepage only) -->
-      {% for js in ["jquery.min.js", "jquery.scrollex.min.js", "jquery.scrolly.min.js", "browser.min.js", "breakpoints.min.js", "util.js", "main.js"] %}
-      <script src="{{ ('javascripts/' ~ js) | url }}"></script>
-      {% endfor %}
 {% endblock %}
