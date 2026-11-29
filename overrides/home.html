@@ -23,6 +23,11 @@
 
 {% block tabs %}
   {{ super() }}
+  {#- Inline SVG icon from Zensical's bundled Font Awesome set (licence comment
+      included in the SVG). width = the icon's viewBox width; height is 1em. -#}
+  {%- macro icon(name, width) -%}
+    {% filter replace("<svg ", '<svg aria-hidden="true" width="' ~ (width / 512) | round(4) ~ 'em" height="1em" ') %}{% include ".icons/fontawesome/" ~ name ~ ".svg" %}{% endfilter %}
+  {%- endmacro %}
 
 
     <!-- Page Wrapper -->
@@ -53,9 +58,9 @@
                 hanna ýmis verkefni, koma þeim í verk og leiðum þig í gegn um ferlið.</p>
               </header>
               <ul class="icons major">
-				  <li><a href="Um-smiðjuna/"><p class="cool-layout">Hugmynd</p><span class="icon solid fa-lightbulb major style1"><span class="label">hugmynd</span></span></a></li>
-				  <li><a href="búnadur/hugbunadur"><p>Hönnun</p><span class="icon solid fa-laptop-code major style3"><span class="label">Hönnun</span></span></a></li>
-				  <li><a href="búnadur/taeki"><p>Framkvæmd</p><span class="icon solid fa-tools major style1"><span class="label">Verk</span></span></a></li>
+				  <li><a href="Um-smiðjuna/"><p class="cool-layout">Hugmynd</p><span class="icon major style1">{{ icon("solid/lightbulb", 384) }}<span class="label">hugmynd</span></span></a></li>
+				  <li><a href="búnadur/hugbunadur"><p>Hönnun</p><span class="icon major style3">{{ icon("solid/laptop-code", 640) }}<span class="label">Hönnun</span></span></a></li>
+				  <li><a href="búnadur/taeki"><p>Framkvæmd</p><span class="icon major style1">{{ icon("solid/screwdriver-wrench", 576) }}<span class="label">Verk</span></span></a></li>
               </ul>
             </div>
           </section>
@@ -91,27 +96,27 @@
                 hér er efni til að koma þér af stað.</p>
               </header>
               <ul class="features">
-                <li class="icon fa-paper-plane"><a href="Um-smiðjuna/starfsfolk">
+                <li class="icon">{{ icon("regular/paper-plane", 576) }}<a href="Um-smiðjuna/starfsfolk">
                   <h3>Tengiliða upplýsingar</h3>
                   <p>Hafðu samband við starfsfólk smiðjunar sem er reiðubúið að aðstoða þig við að komast af stað.</p>
                 </a></li>
-                <li class="icon solid fa-laptop"><a href="búnadur/hugbunadur">
+                <li class="icon">{{ icon("solid/laptop", 640) }}<a href="búnadur/hugbunadur">
                   <h3>Hugbúnaður sem við notum</h3>
                   <p>Kíktu á helstu forritin sem við erum að nota til að hanna nánast hvað sem er.</p>
                 </a></li>
-                <li class="icon solid fa-screwdriver-wrench"><a href="búnadur/taeki">
+                <li class="icon">{{ icon("solid/screwdriver-wrench", 576) }}<a href="búnadur/taeki">
                   <h3>Tækjakostur</h3>
                   <p>Skoðaðu tækjakostin sem er í boði í smiðjunni og finndu hvað hentar best.</p>
                 </a></li>
-                <li class="icon solid fa-toolbox"><a href="búnadur/verkbunadur">
+                <li class="icon">{{ icon("solid/toolbox", 512) }}<a href="búnadur/verkbunadur">
                   <h3>Annar búnaður</h3>
                   <p>Sjáðu ýmsan annan búnað sem við höfum uppá að bjóða.</p>
                 </a></li>
-                <li class="icon regular fa-calendar-days"><a href="dagatal"> 
+                <li class="icon">{{ icon("regular/calendar-days", 448) }}<a href="dagatal"> 
                   <h3>Opnunartímar og dagatal</h3>
                   <p>Finndu út hvað er að gerast í smiðjuni og kíktu á næsta opna hús.</p>
                 </a></li>
-                <li class="icon fa-flag"><a href="Um-smiðjuna/">
+                <li class="icon">{{ icon("regular/flag", 448) }}<a href="Um-smiðjuna/">
                   <h3>Tengslanet</h3>
                   <p>Kynntu þér samstarfsnetið sem smiðjan tilheyrir um allt land og allan heim.</p>
                 </a></li>

@@ -5,8 +5,6 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 */
 
-@import url("https://use.fontawesome.com/releases/v6.6.0/css/all.css");
-@import url("https://use.fontawesome.com/releases/v5.15.4/css/all.css");
 @import url("https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,800,800italic");
 
   /* Keep the homepage content light in both colour schemes. */
@@ -419,7 +417,7 @@
 					background-color: rgba(0, 0, 0, 0.21);
 				}
 
-				#page-wrapper .features li:before {
+				#page-wrapper .features li > svg {
 					display: block;
 					color: var(--fl-yellow);
 					position: absolute;
@@ -450,9 +448,9 @@
 						text-align: center;
 					}
 
-						#page-wrapper .features li:before {
+						#page-wrapper .features li > svg {
 							left: 0;
-							margin: 0 0 1em 0;
+							margin: 0 auto 1em auto;
 							position: relative;
 							top: 0;
 						}
@@ -633,29 +631,17 @@
 			position: relative;
 		}
 
-			#page-wrapper .icon:before {
-				-moz-osx-font-smoothing: grayscale;
-				-webkit-font-smoothing: antialiased;
+			/* Inline SVG icons: 1em tall and sitting on the text baseline the
+			   way the old icon font did */
+			#page-wrapper .icon > svg {
 				display: inline-block;
-				font-style: normal;
-				font-variant: normal;
-				text-rendering: auto;
-				line-height: 1;
-				text-transform: none !important;
-				font-family: 'Font Awesome 5 Free';
-				font-weight: 400;
+				vertical-align: -0.125em;
+				fill: currentColor;
+				overflow: visible;
 			}
 
 			#page-wrapper .icon > .label {
 				display: none;
-			}
-
-			#page-wrapper .icon:before {
-				line-height: inherit;
-			}
-
-			#page-wrapper .icon.solid:before {
-				font-weight: 900;
 			}
 
 			#page-wrapper .icon.major {
@@ -670,9 +656,8 @@
 				width: calc(3em + 2px);
 			}
 
-				#page-wrapper .icon.major:before {
+				#page-wrapper .icon.major > svg {
 					transform: rotate(45deg);
-					display: inline-block;
 					font-size: 1.5em;
 				}
 
