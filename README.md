@@ -4,7 +4,7 @@ Source for [www.fabisa.is](https://www.fabisa.is), the website of Fab Lab Ísafj
 
 The site is built with [Zensical](https://zensical.org/). Pages are written in
 Markdown in the `docs/` folder. The homepage is the exception: it is plain HTML in
-`overrides/home.html`.
+`overrides/home.html`, with its own stylesheet, `docs/stylesheets/landing.css`.
 
 ## Install
 
@@ -53,7 +53,7 @@ Put images in `docs/assets/img/` (or an `images/` folder next to the page) and
 link to them relative to the page:
 
 ```markdown
-![Laser cutter](../assets/img/taeki/epilogmini.webp)
+![ShopBot](../assets/img/smidja/shopbot.jpg)
 ```
 
 Optional extras:
@@ -66,6 +66,10 @@ Optional extras:
 
 Floating images become full width on phones automatically. Please use images
 stored in the repo rather than links to Facebook, since those links expire.
+
+Use JPEG for photos, and PNG for screenshots, logos, diagrams and anything with
+transparency. Keep enough resolution for people to reuse an image in a
+presentation, but take a second look at any file over about 500 KB.
 
 ### Videos and other embeds
 
@@ -99,7 +103,8 @@ toc: true
 
 The colours are defined once at the top of `docs/stylesheets/site.css`
 (charcoal, warm off-white, white and a muted yellow) and are also used by the
-homepage. Use the yellow sparingly, and never for text on a light background.
+homepage, which always stays in the light colours (see the top of
+`docs/stylesheets/landing.css`). Use the yellow sparingly, and never for text on a light background.
 For a yellow call-to-action button use `{ .md-button .md-button--primary }`.
 
 Dark mode uses the same variables with darker values (the
@@ -125,11 +130,18 @@ Pull requests and other branches are only built (as a check), not published.
 | `docs/` | Markdown pages, images and other files |
 | `docs/.nav.yml` | Main menu order |
 | `docs/stylesheets/site.css` | Colours and look of the whole site |
+| `docs/stylesheets/landing.css` | Homepage styles (loaded only on the homepage) |
 | `docs/javascripts/site.js` | PDF embeds |
+| `docs/javascripts/mathjax.js` | Maths formulas (MathJax), loaded only on pages with maths |
 | `overrides/home.html` | The homepage (HTML) |
 | `overrides/main.html` | Template for Markdown pages |
 | `overrides/partials/` | Phone section menu, footer and layout logic |
 | `mkdocs.yml` | Site settings (Zensical reads this file) |
 
-> SEO tip: add `{:rel="nofollow"}` after external links in Markdown, or
-> `rel="nofollow"` in HTML.
+## Credits
+
+- The homepage design is based on [Spectral](https://html5up.net/spectral) by
+  [HTML5 UP](https://html5up.net), used under the
+  [Creative Commons Attribution 3.0](https://html5up.net/license) licence.
+- Icons are from [Font Awesome Free](https://fontawesome.com) (CC BY 4.0), as
+  bundled with Zensical.
