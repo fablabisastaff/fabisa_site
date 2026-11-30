@@ -478,6 +478,15 @@
   aspect-ratio: 16 / 9;
 }
 
+/* Google Calendar (Dagatal): 16:9, but tall enough for the week view on phones */
+.md-typeset .calendar-container iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  min-height: 450px;
+}
+
 .md-typeset .pdf-embed {
   width: 100%;
   min-height: 70vh;
