@@ -48,8 +48,6 @@ plugins:
   - awesome-nav
 
 extra:
-  generator: false
-
   # Course material: these sections also get a contents list (on pages with
   # 3 or more sections) and previous/next links between pages.
   # Any page can show or hide the contents list with `toc: true` or `toc: false`.
