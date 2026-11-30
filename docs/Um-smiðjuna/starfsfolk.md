@@ -20,19 +20,6 @@ Torfnes, 400 Ísafjörður · info hjá fabisa.is · [+354 450 4408](tel:+354450
 
 ---
 
-<style>
-table {
-    border-collapse: collapse;
-}
-table, th, td {
-   border: none;
-}
-blockquote {
-    border-left: none;
-    padding-left: 10px;
-}
-</style>
-
 <div class="grid cards" markdown>
 
 -   :cat:{ .lg .middle } __Þórarinn Bjartur Breiðfjörð - Forstöðumaður__
