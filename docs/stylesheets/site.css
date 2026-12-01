@@ -692,3 +692,39 @@ a[href="https://fablabisafjordur.github.io/docs/"]::after {
   object-fit: cover;
   border-radius: 6px;
 }
+
+/* Logo cards: compact Zensical grid cards with a small logo beside the name.
+   Used on the software page (búnadur/hugbunadur.md) as
+   <div class="grid cards fl-logo-cards" markdown>.
+   Put the logo after the name in the heading: ### Name ![](logo.svg)
+   Cards without a logo simply show the name.
+   Three cards per row on wide screens, two on tablets, one on phones. */
+.md-typeset .grid.fl-logo-cards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+}
+
+.md-typeset .fl-logo-cards h3 {
+  display: flow-root; /* contains the floated logo */
+  min-height: 2rem;
+  margin-top: 0;
+}
+
+.md-typeset .fl-logo-cards h3 img {
+  float: right;
+  width: 2rem;
+  height: 2rem;
+  margin-left: 0.5rem;
+  object-fit: contain;
+}
+
+/* Licence and website line, pinned to the bottom of each card */
+.md-typeset .fl-logo-cards > ul > li {
+  display: flex;
+  flex-direction: column;
+}
+
+.md-typeset .fl-logo-cards li > p:last-child {
+  margin-top: auto;
+  font-size: 0.85em;
+  color: var(--md-default-fg-color--light);
+}
