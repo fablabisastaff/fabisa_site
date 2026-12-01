@@ -1,90 +1,110 @@
 # Tækjabúnaður
 
-Í smiðjunni eru ýmsar tölvustýrðar vélar sem hafa mismunandi eignileka. Vélanar eru valdar til að bæði henta vel í kennslu og frumgerðasmíði.
+Í smiðjunni eru tölvustýrðar vélar til að fræsa, skera, merkja og prenta. Hér er stutt yfirlit yfir vélarnar og til hvers þær eru notaðar. Ef þú ert ekki viss um hvaða vél hentar verkefninu þínu er alltaf hægt að spyrja starfsfólkið.
 
-Hér fyrir neðan eru allar þær vélar sem við höfum upp á að bjóða:
+Nánari upplýsingar, stillingar og leiðbeiningar um vélarnar eru í [Leiðarvísi](https://fablabisafjordur.github.io/docs/).
 
-### Fræsarar
+## Fræsarar
 
----
+Fræsari sker efni með snúningstönn eftir teikningu úr tölvu.
 
-#### Roland Modela mdx20
+<div class="grid cards fl-photo-cards" markdown>
 
-lítil fræsari sem við notum mikið til að gera frumgerðir af rafrásum.
+-   ![Roland MDX-20 fræsarinn á borði með fartölvu á hillu fyrir ofan](../assets/img/taeki/mdx20.webp)
 
-![mdx20](../assets/img/taeki/mdx20.webp){: style="height:60%;width:60%"}
+    ### Roland Modela MDX-20
 
-Dæmi
+    Lítill og nákvæmur fræsari sem við notum aðallega til að fræsa rafrásir úr koparplötum. Hann ræður líka við smáa hluti úr mjúkum efnum eins og vaxi.
 
----
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/mdx-20/)
 
-#### Carvey
+-   ![Carvey fræsarinn með opið lok við hlið tölvu](../assets/img/taeki/carvey.webp)
 
-Litil fræsari sem er afar hentugur fyrir byrjendur og til kennslu.
+    ### Carvey
 
-![carvey](../assets/img/taeki/carvey.webp){: style="height:60%;width:60%"}
+    Lokaður borðfræsari fyrir minni verkefni eins og skilti, útskurð og smáa hluti. Hentar vel byrjendum og í kennslu.
 
-Dæmi
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/carvey/)
 
----
+-   ![ShopBot fræsarinn með útskornum viðarhlutum á vinnuborðinu](../assets/img/taeki/storfræs.jpg){ loading=lazy }
 
-#### Shop-bot
+    ### ShopBot
 
-Stór fræsari sem ræður við stór verkefni og ýmis efni.
+    Stór fræsari fyrir plötuefni. Hentar fyrir stærri verkefni eins og húsgögn, skilti og frumgerðir.
 
-![shopbot](../assets/img/taeki/storfræs.jpg){: style="height:60%;width:60%"}
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/shopbot/)
 
-Dæmi:
+</div>
 
----
+## Skurðar- og merkingarvélar
 
-### Skurðarvélar
+Þessar vélar skera eða grafa í efni eftir teikningu úr tölvu, ýmist með laser eða hníf.
 
+<div class="grid cards fl-photo-cards" markdown>
 
-#### Eplog mini laser
+-   ![Epilog Mini 24 laserskerinn við hlið tölvu](../assets/img/taeki/epilogmini.webp){ loading=lazy }
 
-Leisir skeri sem fljólegt er að skera í 2D og einig hægt að merkja í hluti. Mikkið notaður með bylgju pappa til að prófa frumgerðir.
+    ### Epilog Mini 24
 
-![laser epilog](../assets/img/taeki/epilogmini.webp){: style="height:60%;width:60%"}
+    Laserskeri sem sker og grefur í efni eftir teikningu úr tölvu. Mikið notaður með bylgjupappa til að prófa frumgerðir.
 
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/epilog-mini/)
 
----
+-   ![Roland vínylskerinn á borði við hlið tölvuskjás og vínylrúlla](../assets/img/taeki/rolandcamm.webp){ loading=lazy }
 
-#### Roland Camm
+    ### Roland CAMM-1 GX-24
 
-Vínilskeri sem er mikið notaður við kennslu í grunskólum til að læra á stafræn verkefni þar sem nemendur hanna verkefnin í tölvu og læra að koma hönnun úr tölvu í tæki. Mest notum við vínil filmur en við skerum líka pappír og sveigjanlegar rafrásir.
+    Vínylskeri sem sker límmiða og skilti úr vínyl, fatafilmu fyrir hitapressuna og koparfilmu fyrir sveigjanlegar rafrásir. Mikið notaður í kennslu í grunnskólum.
 
-![alt text](../assets/img/taeki/rolandcamm.webp){: style="height:60%;width:60%"}
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/roland-camm/)
 
----
+-   ![xTool F2 Ultra UV laserinn í lokuðu húsi við hlið tölvu](../assets/img/taeki/xtool.jpg){ loading=lazy }
 
-### 3D prentarar
+    ### xTool F2 Ultra UV
 
-![alt text](../assets/img/taeki/ultimakers.webp){: style="height:60%;width:60%"}
+    UV-laser sem grefur fínar myndir og texta í gler, kristal, plast og fleiri efni með litlum hita. Hann getur líka grafið inn í glært gler og kristal.
 
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/xtool/)
 
-#### Ultimaker 2 
+</div>
 
-3D prentarar eru mikið notaðir til að búa til flókin form og í kennslu til að læra inn á 3D forrit eins og [Blender 3d](/búnadur/hugbunadur/#blender-3d) og [Ondsel](/búnadur/hugbunadur/#ondsel)
+## 3D prentarar
 
-#### Ultimaker 3
+Þrívíddarprentari byggir hlut úr plasti, eitt lag í einu, eftir þrívíddarteikningu.
 
-Nýri útgáfa af ultimaker 3 sem auðvelt er að nota með usb prentarinn sér líka um að stilla sig sjálfur sem einfaldar hlutina töluvert fyrir byrjendur.
+<div class="grid cards fl-photo-cards" markdown>
 
----
+-   ![Prusa MK4S þrívíddarprentari í glugga smiðjunnar](../assets/img/taeki/prusa-mk4s.jpg){ loading=lazy }
 
-### Annað
+    ### Prusa MK4S
 
+    Þrívíddarprentari fyrir dagleg verkefni, til dæmis nytjahluti og frumgerðir úr PLA, PETG og TPU.
 
-#### Presius plastic vélar
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/prusa-mk4s/)
 
-Smiðjan er með nokrar vélar til að endurvinna plast og búa til hrafefni. Við erum líka með rými í vinnsu til að vinna með vélanar.
+-   ![Tveir Prusa CORE One L þrívíddarprentarar hlið við hlið](../assets/img/taeki/prusa-core-one-l.jpg){ loading=lazy }
 
----
+    ### Prusa CORE One L
 
+    Tveir stórir, lokaðir prentarar með upphituðu prentrými. Henta fyrir stóra hluti og efni sem eiga það til að verpast, eins og ABS og ASA.
 
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/prusa-core-one-l/)
 
+</div>
 
+## Annar búnaður
 
+<div class="grid cards fl-photo-cards" markdown>
 
-  
+-   ![Prima hitapressan opin í glugga smiðjunnar](../assets/img/taeki/heat-press.jpg){ loading=lazy }
+
+    ### Prima PPMC 38 hitapressa
+
+    Hitapressa til að pressa vínyl og prentaðar myndir á boli, töskur og aðra flata hluti.
+
+    [:octicons-arrow-right-24: Leiðarvísir](https://fablabisafjordur.github.io/docs/machines/heat-press/)
+
+</div>
+
+**Precious Plastic:** Smiðjan er líka með vélar til að endurvinna plast og búa til nýtt hráefni úr því.
+[:octicons-arrow-right-24: Um Precious Plastic verkefnið](../Starfsemi/Samfélag/precious-plastic.md)

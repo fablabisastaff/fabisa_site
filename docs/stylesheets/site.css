@@ -674,3 +674,21 @@ a[href="https://fablabisafjordur.github.io/docs/"]::after {
     font-weight: normal;
     opacity: 0.7;
 }
+
+/* Photo cards: Zensical grid cards with same-size square photos.
+   Used on the equipment page (búnadur/taeki.md) as
+   <div class="grid cards fl-photo-cards" markdown>.
+   Three cards per row on wide screens, two on tablets, one on phones.
+   For at most two per row, change 15rem to 17rem.
+   auto-fill (not auto-fit) keeps a lone card at normal width. */
+.md-typeset .grid.fl-photo-cards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+}
+
+.md-typeset .fl-photo-cards img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
