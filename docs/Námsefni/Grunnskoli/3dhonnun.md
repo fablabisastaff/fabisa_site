@@ -81,6 +81,6 @@ Hér eru leiðbeiningar til að 3D prenta hlutina þegar þeir eru tilbúnir.
 
 ### Leiðbeiningar Prusa
 
-![Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_331e1e498f3f4f6ea36190fc58ab1fb1.pdf)
+[Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_331e1e498f3f4f6ea36190fc58ab1fb1.pdf)
 ![hafey bækur](https://www.fabmennt.com/_files/ugd/0ebced_331e1e498f3f4f6ea36190fc58ab1fb1.pdf){ type=application/pdf style="min-height:600px;width:100%" }
 
