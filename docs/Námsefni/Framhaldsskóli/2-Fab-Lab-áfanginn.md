@@ -6,7 +6,7 @@
 
 ## 3D hönnun
 
-Hér opnið þið TinkerCAD:
+Hér opnið þið Tinkercad:
 
 [Hópur 1](https://www.tinkercad.com/joinclass/GYAF9VJFR){ .md-button }
 

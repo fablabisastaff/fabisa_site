@@ -1,11 +1,11 @@
 # SVG-PCB
 
-Verkfæri til að hann prentplötur í SVG kóða sem má śiðan breyta og aðlaga.
+Verkfæri til að hanna prentplötur í SVG kóða sem má síðan breyta og aðlaga.
 
 [Hlekkur á SVG-PCB](https://leomcelroy.com/svg-pcb-website/#/home){:rel="nofollow"}
 
 
-## leiðbeiningar á ensku
+## Leiðbeiningar á ensku
 
 This open-source in-browser editor lets you design Printed Circuit Boards (PCB) from a code description. The result is a svg file suitable for most PCB prototyping solutions.
 

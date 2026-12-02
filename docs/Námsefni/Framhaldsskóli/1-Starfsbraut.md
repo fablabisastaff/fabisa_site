@@ -6,6 +6,6 @@
 
 ## 3D teikning
 
-[TinkerCAD](https://www.tinkercad.com/joinclass/JUKS96Y9E){ .md-button }
+[Tinkercad](https://www.tinkercad.com/joinclass/JUKS96Y9E){ .md-button }
 
 (Notandanafnið er nafnið þitt með lágstöfum og engum íslenskum stöfum)

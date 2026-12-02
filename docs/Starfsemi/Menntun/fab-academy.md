@@ -3,7 +3,7 @@
 ## 2025
 
 
-[Námsíða smiðjunar 2025](https://fabacademy.org/2025/labs/isafjordur/)
+[Námssíða smiðjunnar 2025](https://fabacademy.org/2025/labs/isafjordur/)
 
 
 

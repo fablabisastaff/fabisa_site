@@ -4,7 +4,7 @@
 
 *Föstudagurinn 11. október 2024 kl. 14:10*
 
-Í þessari viku teiknar þú, fræsir, lóðar og forritar rafrás með ATtiny412 örtölvu. 
+Í þessari viku teiknar þú, fræsir, lóðar og forritar rafrás með ATtiny412 örtölvu.
 
 ## Myndböndin frá Andra
 
@@ -50,7 +50,7 @@ Til að tengja brettið ykkar við tölvuna þurfið þið [serial UPDI-3 pinna]
 
 ![FTDI snúra](images/ftdi.jpg)
 
-Ef þið eigið ekki FTDI snúru, þá eru til aðrar leiðir til að búa til USB-to-serial converter til að tengjast brettinu ykkar: 
+Ef þið eigið ekki FTDI snúru, þá eru til aðrar leiðir til að búa til USB-to-serial converter til að tengjast brettinu ykkar:
 
 - Ef þið eigið til FT230XS FTDI rásina þá getið þið búið til [Bridge Serial FT230XS](https://gitlab.fabcloud.org/pub/programmers/programmer-serial-ft230xs){:rel="nofollow"}
 - Ef þið eigið til SAMD11 þá getið þið búið til [Bridge Serial D11C](https://gitlab.fabcloud.org/pub/programmers/programmer-serial-d11c){:rel="nofollow"} eða [SAMD11 dual serial](https://fabacademy.org/2020/labs/ulb/students/quentin-bolsee/projects/dual_serial/){:rel="nofollow"} (ég bjó til dual serial brettið um daginn og það virkar vel)

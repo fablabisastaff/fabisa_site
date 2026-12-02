@@ -29,7 +29,7 @@ Mynd og texti með kassa utan um skorin í vínyl til að búa til stensil.
 
 ## Leiðbeiningar fyrir Roland vínylskera
 
-Hér eru leiðbeiningar til að búa til hlutina þegar þeir teikningarnar eru tilbúnar.
+Hér eru leiðbeiningar til að búa til hlutina þegar teikningarnar eru tilbúnar.
 
 [Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_d5604c3b6209441c8c1d76a170cc5a01.pdf)
 ![hafey bækur](https://www.fabmennt.com/_files/ugd/0ebced_d5604c3b6209441c8c1d76a170cc5a01.pdf){ type=application/pdf style="min-height:600px;width:100%" }

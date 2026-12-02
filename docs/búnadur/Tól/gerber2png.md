@@ -1,6 +1,6 @@
 # Gerber 2 png
 
-Verkfæri sem gerir okkur kleift að taka gerber skrá úr KiCad og breytta í PNG mynd sem við nottum til að fræsa rafrásir.
+Verkfæri sem gerir okkur kleift að taka gerber skrá úr KiCad og breyta í PNG mynd sem við notum til að fræsa rafrásir.
 
 
 [Hlekkur á gerber2png](https://gerber2png.fablabkerala.in/){:rel="nofollow"}
@@ -9,10 +9,10 @@ Verkfæri sem gerir okkur kleift að taka gerber skrá úr KiCad og breytta í P
 
 ## Leiðbeiningar á ensku
 
-GerberViewer 
+GerberViewer
 
 
-GerberViewer is an open-source web application that serves as a versatile tool for viewing Gerber files and streamlining the conversion of Gerber files into PNG images. 
+GerberViewer is an open-source web application that serves as a versatile tool for viewing Gerber files and streamlining the conversion of Gerber files into PNG images.
 
 ## Features
 
@@ -33,7 +33,7 @@ Before using the Gerber-to-PNG Converter, make sure you have the following:
 
 ### Installation
 
-No installation is required for this web application. Access it directly through your web browser 
+No installation is required for this web application. Access it directly through your web browser
 ## Usage
 
 1. Navigate to the GerberViewer folder and Simply open the index.html file in the browser.

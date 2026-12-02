@@ -1,6 +1,6 @@
 # Hönnun fyrir laserskera
 
-Kennsluefni til að hanna og nota laser skera.
+Kennsluefni til að hanna og nota laserskera.
 
 ## Glasamotta
 

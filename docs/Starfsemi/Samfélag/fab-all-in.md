@@ -2,13 +2,13 @@
 
 ![fab all in](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzSK3TF8W3pVL13t2cf5Av315iiq9cMPpfOA&s)
 
-Smiðjan hefur tekið þátt frá því 2022 í Fab All-in. þar er lög sérstök áhersla á áhrif sem fab lab smiðjur geta haft óháð tækni.
+Smiðjan hefur tekið þátt frá því 2022 í Fab All-In. Þar er lögð sérstök áhersla á áhrif sem Fab Lab smiðjur geta haft óháð tækni.
 
 Námskeiðið stendur yfir frá febrúar til maí á hverju ári. Smiðjan hefur aðstoðað við að þróa kennsluna.
 
 ![faballin](image.png)
 
-## upplýsingar á ensku
+## Upplýsingar á ensku
 
 Designed to increase belonging, expand (inclusive, urgent, enivro-social-econ-cultural-etc) impact, and create community
 ___
@@ -26,7 +26,7 @@ This interactive set of eight sessions builds skills, knowledge, and capability 
 
 ### Course Structure:
 
-* We begin by hearing innovators from the FabLab network sharing some innovations already happening in this way. 
+* We begin by hearing innovators from the FabLab network sharing some innovations already happening in this way.
     *Themed sessions with a series of short presentations from regional leaders elevate stories of existing exceptional work from teams around the world – especially hearing from labs and initiatives that have scaled inclusive to those people and topics that have been under-represented in the Fab network.
     *Each session will also feature application opportunities and interaction— including a curriculum for exploring and developing plans, dialog with colleagues, sharing more details about challenges with solutions people developed iteratively, and conducting collaborative project development input sessions.
 * Two skills deep-dive sessions later in the semester will workshop several skills areas, plus an optional open-office hours session for co-working time.
@@ -58,7 +58,7 @@ ___
 
 ### Curriculum Overview
 
-This series of eight community-led sessions are held from **9:00-11:00am US EST**. It will include practical support (and your own projects) centered on building inclusive communities around digital fabrication. 
+This series of eight community-led sessions are held from **9:00-11:00am US EST**. It will include practical support (and your own projects) centered on building inclusive communities around digital fabrication.
 
 **Here is a preliminary listing of topics and presenters from the learning community:**
 
@@ -68,19 +68,19 @@ This series of eight community-led sessions are held from **9:00-11:00am US EST*
 
 * Session 1: All-In -- February 5, 2024
 * Session 2: Systemic All-in Impact – February 19, 2024
-* Session 3: The Natural/Cultural Context  -- -- March 4, 2024 
-* Session 4: —Skills + Workshop-Office Hours-- March 18, 2024 
+* Session 3: The Natural/Cultural Context  -- -- March 4, 2024
+* Session 4: —Skills + Workshop-Office Hours-- March 18, 2024
 * Session 5: Economic Vitality -- April 15, 2024
-* Session 6: —Skills + Workshop-Office Hours --April 29, 2024 
+* Session 6: —Skills + Workshop-Office Hours --April 29, 2024
 * Session 7: —Final Co-work Session (Optional) – May 6, 2024
 * Session 8: Solutionspalooza -- May 13, 2024 and May 14, 2024 (double session)
 
 ___
 
-#### Session 1 :  Systemic All-in Impact 
+#### Session 1 :  Systemic All-in Impact
 
-* **Welcome** 
-* **Stories** 
+* **Welcome**
+* **Stories**
     * Welcome from Around the World - Sherry Lassiter, Beno Juarez, Pradnya P Shindekar, Rico Kanthatham, Nuria Robles **Peru, Spain, India, United States, Japan**
     * Solution Making Through Inclusion/ Scout & Scale + Tech/Learning Bias - Megan Smith, **shift7 United States**
     * Highlights from Year 1 - Insights from the first Cohort **Global**
@@ -91,7 +91,7 @@ ___
 
 ___
 
-#### Session 2:  Systemic All-in Impact 
+#### Session 2:  Systemic All-in Impact
 **Check in**
 
 
@@ -108,7 +108,7 @@ ___
 
 ___
 
-#### Session 3: The Natural/Cultural Context 
+#### Session 3: The Natural/Cultural Context
 **Check in**
 
 
@@ -118,7 +118,7 @@ ___
 * Self-Sufficient Community and Culture:  Blair Evans, **Incite-Focus, Detroit, United States**
 * Circular Economy with Natural Materials:  Alysia Garmulewicz and Pilar Bolumburu, **Santiago, Chile**
 * Rural Community Revitalization: Setyawan Wibowo **Indonesia**
-* Fab Cities: Tomas Diez **Barcelona, Spain** 
+* Fab Cities: Tomas Diez **Barcelona, Spain**
 
 
 **Project Guidance:**  Document early indicator results; Assess underlying forces and factors; Adapt and adjust.
@@ -178,6 +178,6 @@ ___
 
 Fab All-In has been co-created by a team of Fab Lab community colleagues working with Fab Foundation leadership – our Fab All-In Faculty is from all over the world.  The 1st Fab All-In Course Program of 6 sessions was held during the Fall of 2022.  We also held a recitation sampler (1 hour) in May 2023 as a session in Fab Academy spring 2023.
 
-For the 2nd Fab All-In Course Program - Spring 2024, there will be 8 sessions outlined above – our collaborative faculty continues and we also welcome several alumni of session-1 to join in sharing-teaching-co creating the Fab All-In course. 
+For the 2nd Fab All-In Course Program - Spring 2024, there will be 8 sessions outlined above – our collaborative faculty continues and we also welcome several alumni of session-1 to join in sharing-teaching-co creating the Fab All-In course.
 
 

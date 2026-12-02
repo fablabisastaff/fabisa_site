@@ -1,6 +1,6 @@
 # 3D hönnun
 
-Thinkercad
+Tinkercad
 
 [GÍ haust 2026](https://www.tinkercad.com/joinclass/EXVWRB3XJ)
 
@@ -8,7 +8,7 @@ Thinkercad
 
 [Grunnskólinn á Ísafirði - unglingastig](https://www.tinkercad.com/joinclass/PBV9T6MVJ)
 
-Opiðhús: [opiðhús](https://www.tinkercad.com/joinclass/2QZELM3QH)
+Opið hús: [Opið hús](https://www.tinkercad.com/joinclass/2QZELM3QH)
 
 [Grunnskólinn á Ísafirði - miðstig](https://www.tinkercad.com/joinclass/5NP29MMX4)
 
@@ -18,7 +18,7 @@ Opiðhús: [opiðhús](https://www.tinkercad.com/joinclass/2QZELM3QH)
 
 [Grunnskóli Önundarfjarðar](https://www.tinkercad.com/joinclass/LTZYDAYTL)
 
-Námsefni til að læra að búa til hlutti í þrívídd.
+Námsefni til að læra að búa til hluti í þrívídd.
 
 ## Smíðum kofa
 

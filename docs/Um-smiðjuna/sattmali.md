@@ -1,9 +1,9 @@
 # Alþjóðasáttmáli
 
-## Um sáttmálan
+## Um sáttmálann
 
 Fab Lab smiðjur um allan heim fylgja sáttmála sem kallast Fab charter og var búinn til 2007.<br> Allar smiðjur hafa sama vegvísi til að tryggja samræmt starf í öllum smiðjum.
-<br>Í kaffi horninu á smiðjuni má sjá sáttmálan á ýmsum tungumálum.
+<br>Í kaffihorninu á smiðjunni má sjá sáttmálann á ýmsum tungumálum.
 
 ![vantar mynd af fab charter](../assets/img/images/kaffihorn.png){: style="height:70%;width:70%"}
 
@@ -57,7 +57,7 @@ open access for individuals as well as scheduled access for programs
 | ------------ | ---------------------------------------------------------- | --------------- | ------------------------------------------------------------ |
 | **Rekstur:** | Að aðstoða við tiltekt, viðhald og endurbætur á smiðjunni. | **Operations:** | Assisting with cleaning, maintaining, and improving the lab. |
 | **Þekking:** | Að leggja þitt af mörkum við skráningu og leiðsögn.        | **Knowledge:**  | Contributing to documentation and instruction.               |
- 
+
 ---
 
 ## Hver á Fab Lab uppfinningar - Who owns fab lab inventions?
@@ -76,7 +76,7 @@ but should remain available for individuals to use and learn from.
 
 Mögulegt er að nýta Fab Lab smiðjur fyrir atvinnulífið við mótun frumgerða og gerjun hugmynda. <br>
  Slík starfsemi ætti að vaxa út úr smiðjunni fremur en að vaxa innan hennar. <br>
- Hún ætti ekki raska annarri starfsemi Fab Lab og ætti að gagnast hugvitsfólki,<br>
+ Hún ætti ekki að raska annarri starfsemi Fab Lab og ætti að gagnast hugvitsfólki,<br>
 smiðjum, samstarfsneti og vistkerfi nýsköpunar.
 
 Commercial activities can be prototyped and incubated in a fab lab,<br>

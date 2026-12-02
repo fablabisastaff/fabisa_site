@@ -1,4 +1,4 @@
-# Framhaldskóli
+# Framhaldsskóli
 
 ## Kennsla
 
@@ -7,11 +7,11 @@ Fab Lab Ísafjörður hefur í samstarfi við Menntaskólann á Ísafirði boði
 Nemendur læra á búnað eins og:
 
 
-- **Laser skera** sem er notaður til að skera og grafa í fjölbreytt efni.<br>
+- **Laserskera** sem er notaður til að skera og grafa í fjölbreytt efni.<br>
 - **3D prentara** til að búa til frumgerðir og hönnun.<br>
 - **CNC fræsivél** sem er notuð til að vinna með nákvæmni í stórum verkum.<br>
 - **Rafeindatækni** þar sem nemendur læra að hanna og búa til eigin rafrásir.<br>
-  
+
 Markmið námsins er að efla skapandi hugsun og tækniþekkingu nemenda með því að láta þá taka virkan þátt í ferlinu frá hugmynd til framkvæmda. Verkefnin sem unnin eru í Fab Lab hjálpa nemendum að þróa verkfæraþekkingu sem nýtist þeim í framtíðarstörfum á sviði tækni, hönnunar og nýsköpunar.
 
 Samstarfið milli Menntaskólans á Ísafirði og Fab Lab Ísafjarðar stuðlar að því að nemendur fái menntun í stafrænum framleiðsluferlum og sköpunarhæfni, þar sem hugvit og tækni renna saman í eitt.

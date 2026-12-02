@@ -6,28 +6,28 @@
 
 Í þessari viku skissar þú upp hugmynd að lokaverkefni í Fab Academy. Best er að hafa nokkrar hugmyndir í takinu og nota kröfurnar um lokaverkefni til að velja eina af þeim:
 
-> - Your project should incorporate 
+> - Your project should incorporate
     - 2D and 3D design,
     - additive and subtractive fabrication processes,
     - electronics design and production,
     - embedded microcontroller interfacing and programming,
     - system integration and packaging
 > - Where possible, you should make rather than buy the parts of your project
-  - Projects can be separate or joint, but need to show individual mastery of the skills, and be independently operable 
+  - Projects can be separate or joint, but need to show individual mastery of the skills, and be independently operable
 
 *(úr Fab Academy 2024 með fyrirvara um breytingar 2025)*
 
-Góð dæmi um lokaverkefni eru [hér](http://academy.cba.mit.edu/classes/project_development/index.html){:rel="nofollow"}. 
+Góð dæmi um lokaverkefni eru [hér](http://academy.cba.mit.edu/classes/project_development/index.html){:rel="nofollow"}.
 
 [Innblástur úr Fab Academy 2024](https://finalprojects.fabacademy.org/#/schedule/2024){:rel="nofollow"}
 
 Ég mæli líka með að skoða sýnidæmin sem Neil hefur útbúið í [output devices](https://academy.cba.mit.edu/classes/output_devices/index.html){:rel="nofollow"}, [input devices](https://academy.cba.mit.edu/classes/output_devices/index.html){:rel="nofollow"} og [networking](https://academy.cba.mit.edu/classes/networking_communications/index.html){:rel="nofollow"} til að sjá hvers konar rafeindaíhluti við erum að nota og hvað þeir geta gert. Á þessum síðum getið þið ýtt á Ctrl+F og leitað að "video" til að sjá örstutt myndbönd af því hvað rásirnar gera.
 
-Ef þér gefst tími til, þá er góð hugmynd að skoða vikuverkefnin í Fab Academy, velta fyrir sér hvað þig langar að gera og athuga hvort það þurfi eitthvað þurfi að panta. Hér er [dagskráin](https://fabacademy.org/2025/schedule.html){:rel="nofollow"}; verkefni hverrar viku er að finna neðst á síðunum.
+Ef þér gefst tími til, þá er góð hugmynd að skoða vikuverkefnin í Fab Academy, velta fyrir sér hvað þig langar að gera og athuga hvort það þurfi að panta eitthvað. Hér er [dagskráin](https://fabacademy.org/2025/schedule.html){:rel="nofollow"}; verkefni hverrar viku er að finna neðst á síðunum.
 
 ## Inventory
 
-Taktu líka saman lista af efnum og íhlutum sem þarf að panta í lokaverkefnið áður en Fab Academy hefst. 
+Taktu líka saman lista af efnum og íhlutum sem þarf að panta í lokaverkefnið áður en Fab Academy hefst.
 
 Ef þig langar t.d. að nota [Valchromat](https://www.thco.is/product-category/a-vegginn/valchromat/){:rel="nofollow"} í staðinn fyrir krossvið í fræsingarvikunni (einn af nemendunum mínum í MÍ er t.d. að vinna í að smíða [Layer Chair](http://www.dyvikdesign.com/site/portfolio-jens/the-layer-chair-amsterdam-edition.html){:rel="nofollow"}) eða tvílitað [plexigler](https://hobarts.com/collections/laminate) eða [MDF](https://hobarts.com/collections/sublimation){:rel="nofollow"} til að fá ákveðinn [effekt](https://fablableon.org/wp-content/uploads/2024/07/2.jpg){:rel="nofollow"} í laservikunni, þá þarf að panta það með góðum fyrirvara.
 
@@ -57,13 +57,13 @@ Traustar:
 
 #### Mín meðmæli
 
-Ég mæli sterklega með að nota staka örtölvu eins og ATtiny eða SAMD21 í lokaverkefninu, frekar en bretti eins og Xiao. Ástæðan er að þá ertu komin/n á hæsta stigið í rafrásagerð í Fab Academy. Þar til árið 2023 var alltaf gerð krafa um að setja örtölvuna á brettið, en núna má nota Xiao bretti og Raspberry Pi Pico W. Það er mjög þægilegt að nota þessi tilbúnu bretti, en þá kynnist þú ekki ákveðnum grundvallaratriðum. 
+Ég mæli sterklega með að nota staka örtölvu eins og ATtiny eða SAMD21 í lokaverkefninu, frekar en bretti eins og Xiao. Ástæðan er að þá ertu komin/n á hæsta stigið í rafrásagerð í Fab Academy. Þar til árið 2023 var alltaf gerð krafa um að setja örtölvuna á brettið, en núna má nota Xiao bretti og Raspberry Pi Pico W. Það er mjög þægilegt að nota þessi tilbúnu bretti, en þá kynnist þú ekki ákveðnum grundvallaratriðum.
 
 Ég er ansi hrifinn af [SAMD21](https://www.digikey.com/en/products/detail/microchip-technology/ATSAMD21E18A-AUT/4878871){:rel="nofollow"}. Að mínu mati er SAMD21 arftaki ATmega328P örtölvunnar sem er í Arduino Uno.
 
-ATmega328P getur ekki staðið ein og sér; hún þarf kristal til að nota sem klukku og hún þarf líka USB-to-serial converter til þess að hægt sé að forrita hana í gegnum USB tengi. 
- 
-SAMD21 er miklu öflugri og þægilegri. Hún er með þetta allt innbyggt. SAMD21 getur staðið ein og sér; eina aukaskrefið sem bætist við þegar maður notar SAMD21 er að setja bootloader á hana með forritara. Eftir það er hægt að forrita hana beint í gegnum USB tengi, og hún styður bæði við Arduino IDE og MicroPython. Hún er líka með mjög góða analog-to-digital breytu, sem gerir allar mælingar með analog skynjurum betri. 
+ATmega328P getur ekki staðið ein og sér; hún þarf kristal til að nota sem klukku og hún þarf líka USB-to-serial converter til þess að hægt sé að forrita hana í gegnum USB tengi.
+
+SAMD21 er miklu öflugri og þægilegri. Hún er með þetta allt innbyggt. SAMD21 getur staðið ein og sér; eina aukaskrefið sem bætist við þegar maður notar SAMD21 er að setja bootloader á hana með forritara. Eftir það er hægt að forrita hana beint í gegnum USB tengi, og hún styður bæði við Arduino IDE og MicroPython. Hún er líka með mjög góða analog-to-digital breytu, sem gerir allar mælingar með analog skynjurum betri.
 
 En fyrst og fremst er það mest töff að nota örtölvuna eina og sér og setja hana á brettið.
 
@@ -86,23 +86,23 @@ En fyrst og fremst er það mest töff að nota örtölvuna eina og sér og setj
         <source src="https://files.svavar.cc/fab/two-neopixels.mp4" type="video/mp4">
     </video>
 
-Í [Neopixel Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels){:rel="nofollow"} stendur að hámarksstraumnotkun hverrar [Neopixel díóðu](https://www.digikey.com/en/products/detail/adafruit-industries-llc/3094/6058485){:rel="nofollow"} sé 60 milliamper.  
+Í [Neopixel Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels){:rel="nofollow"} stendur að hámarksstraumnotkun hverrar [Neopixel díóðu](https://www.digikey.com/en/products/detail/adafruit-industries-llc/3094/6058485){:rel="nofollow"} sé 60 milliamper.
 
 Samkvæmt því þá getur [þetta 3A USB hleðslutæki](https://kisildalur.is/category/46/products/3264){:rel="nofollow"} knúið allt að 50 Neopixels:
 
 $$\frac{3A}{0.06A}=50$$
 
-Það er ætti að duga í nánast hvað sem er.
+Það ætti að duga í nánast hvað sem er.
 
 ##### Hversu mikið afl þarftu til að opna dyr?
 
 ![](images/solenoid-lock.jpg){: style="width:40%"}
 
-Til að láta [solenoid](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1512/5353651){:rel="nofollow"} opna dyr þarftu um það bil 0,5A með 12V aflgjafa, skv [þessu datasheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1917/1512_Web.pdf){:rel="nofollow"}.  
+Til að láta [solenoid](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1512/5353651){:rel="nofollow"} opna dyr þarftu um það bil 0,5A með 12V aflgjafa, skv. [þessu datasheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1917/1512_Web.pdf){:rel="nofollow"}.
 
 ##### Nokkrir aflgjafar sem koma til greina
 
-###### Hefðbundnir spennubreytar  
+###### Hefðbundnir spennubreytar
 
 *   [3-12V 7.2W spennubreytir](https://elko.is/vorur/nedis-spennubreytir-240v-i-3-12v-288101/ACPA006){:rel="nofollow"}
 *   [3-12V 24W spennubreytir](https://kisildalur.is/category/46/products/559){:rel="nofollow"} (líklega bestur miðað við verðið)  
@@ -114,7 +114,7 @@ Ef þú kaupir svona spennubreyti þá þarftu líka að kaupa [samsvarandi teng
 
 Minnstu og ódýrustu USB hleðslutækin gefa bara 1A; það er nóg til að knýja ca. 16 Neopixels. [Svoleiðis hleðslutæki](https://kisildalur.is/category/46/products/835) eru ofan í skúffum á eiginlega öllum heimilum.
 
-Öflugri hleðslutæki:  
+Öflugri hleðslutæki:
 
 *   [5V 2.4A USB-A hleðslutæki](https://elko.is/vorur/sandstrom-12w-usb-a-hledslutaeki-325577/S6W2424){:rel="nofollow"}
 *   [5-12V 18W USB-A hleðslutæki](https://elko.is/vorur/nedis-hledslutaeki-18w-usb-a-316797/WCQC302ABK){:rel="nofollow"} (styður QC 3.0, sjá nánari upplýsingar [hér](https://nedis.com/en-us/product/computer-and-mobile/power-supply/usb-chargers/550732027/wall-charger-18-w-quick-charge-feature-15-20-30-a-number-of-outputs-1-usb-a-no-cable-included-automatic-voltage-selection){:rel="nofollow"})
@@ -122,15 +122,15 @@ Minnstu og ódýrustu USB hleðslutækin gefa bara 1A; það er nóg til að kn�
 *   [5-12V 6A USB-A bílahleðslutæki](https://kisildalur.is/category/46/products/1113){:rel="nofollow"} (styður QC 3.0)
 *   [5V 2,4A USB-A power bank](https://kisildalur.is/category/46/products/3573){:rel="nofollow"}
 
-Þessi hleðslutæki eru með gamaldags USB-A tengi. Síðan þarftu líka að kaupa [USB-A framlengingarsnúru](https://elko.is/vorur/nedis-usb-a-kk-i-usb-a-kvk-snura-135380/CCGB60010BK20){:rel="nofollow"} (eða [venjulega USB-A í USB-A snúru](https://tolvutek.is/Snurur-og-kaplar/USB-kaplar-og-fjoltengi/USB3.0-A-A-kapall%2C-2-metrar%2C-hann-hann%2C-svartur/2_20976.action){:rel="nofollow"} og [millistykki](https://elko.is/vorur/nedis-usb-a-usb-a-millistykki-136890/CCGB60900BK){:rel="nofollow"}) sem liggur yfir í tækið þitt, og inni í tækinu verður [USB Quick Charge hack](https://fabacademy.org/2018/labs/fablabulb/students/nicolas-decoster/alumnus/projects/qc/){:rel="nofollow"} rafrás sem gerir þér kleift að velja spennu fyrir tækið. Ef 5V spenna er nóg þá þarftu ekki USB Quick Charge hack rafrásina.    
+Þessi hleðslutæki eru með gamaldags USB-A tengi. Síðan þarftu líka að kaupa [USB-A framlengingarsnúru](https://elko.is/vorur/nedis-usb-a-kk-i-usb-a-kvk-snura-135380/CCGB60010BK20){:rel="nofollow"} (eða [venjulega USB-A í USB-A snúru](https://tolvutek.is/Snurur-og-kaplar/USB-kaplar-og-fjoltengi/USB3.0-A-A-kapall%2C-2-metrar%2C-hann-hann%2C-svartur/2_20976.action){:rel="nofollow"} og [millistykki](https://elko.is/vorur/nedis-usb-a-usb-a-millistykki-136890/CCGB60900BK){:rel="nofollow"}) sem liggur yfir í tækið þitt, og inni í tækinu verður [USB Quick Charge hack](https://fabacademy.org/2018/labs/fablabulb/students/nicolas-decoster/alumnus/projects/qc/){:rel="nofollow"} rafrás sem gerir þér kleift að velja spennu fyrir tækið. Ef 5V spenna er nóg þá þarftu ekki USB Quick Charge hack rafrásina.
 
 ###### Hleðslutæki með nútíma USB-C tengi
 
 *   [5V 5A USB-C hleðslutæki](https://elko.is/vorur/samsung-hledslutaeki-25w-usb-c-hvitt-341276/EPT2510NWEGEU){:rel="nofollow"} (ég veit ekki hvort það styðji við hærri spennu með QC 3.0, en það gefur a.m.k. nægan straum við 5V spennu)
-*   [5-20V 65W USB-A og USB-C hleðslutæki](https://elko.is/vorur/nedis-hledslutaeki-gan-65w-pd-311772/WCGPD65W100BK){:rel="nofollow"} (styður QC 3.0, sjá nánari upplýsingar [hér](https://nedis.com/en-us/product/computer-and-mobile/power-supply/usb-chargers/550783985/wall-charger-65-w-gan-quick-charge-feature-30-325-a-number-of-outputs-3-usb-a-2x-usb-c-automatic-voltage-selection){:rel="nofollow"}) 
+*   [5-20V 65W USB-A og USB-C hleðslutæki](https://elko.is/vorur/nedis-hledslutaeki-gan-65w-pd-311772/WCGPD65W100BK){:rel="nofollow"} (styður QC 3.0, sjá nánari upplýsingar [hér](https://nedis.com/en-us/product/computer-and-mobile/power-supply/usb-chargers/550783985/wall-charger-65-w-gan-quick-charge-feature-30-325-a-number-of-outputs-3-usb-a-2x-usb-c-automatic-voltage-selection){:rel="nofollow"})
 *   [5-12V 27W USB-C bílahleðslutæki](https://www.oreind.is/product/hledslutaeki-i-bil-med-usb-c-pd-og-usb-a-qc-27w-59521/){:rel="nofollow"} (styður QC 3.0, getur gefið 18W með USB-A tenginu)
 
-Þessi hleðslutæki eru með nútíma USB-C tengi. Þau eru öflugust. Ég á eftir að ganga úr skugga um að þau virki fyrir okkur. Síðan þurfið þið líka að kaupa USB-C framlengingarsnúru (það er að segja [USB-A í USB-C snúru](https://elko.is/vorur/nedis-usb-a-i-usb-c-32-gen-1-snura-324922/CCGW61600BK10){:rel="nofollow"} plús [millistykki](https://elko.is/vorur/nedis-usb-a-usb-a-millistykki-136890/CCGB60900BK){:rel="nofollow"}) sem liggur yfir í tækið þitt, og inni í tækinu verður [USB Quick Charge hack](https://fabacademy.org/2018/labs/fablabulb/students/nicolas-decoster/alumnus/projects/qc/){:rel="nofollow"} rafrás sem gerir þér kleift að velja spennu fyrir tækið. Ef 5V spenna er nóg þá þarftu ekki USB Quick Charge hack rafrásina.  
+Þessi hleðslutæki eru með nútíma USB-C tengi. Þau eru öflugust. Ég á eftir að ganga úr skugga um að þau virki fyrir okkur. Síðan þurfið þið líka að kaupa USB-C framlengingarsnúru (það er að segja [USB-A í USB-C snúru](https://elko.is/vorur/nedis-usb-a-i-usb-c-32-gen-1-snura-324922/CCGW61600BK10){:rel="nofollow"} plús [millistykki](https://elko.is/vorur/nedis-usb-a-usb-a-millistykki-136890/CCGB60900BK){:rel="nofollow"}) sem liggur yfir í tækið þitt, og inni í tækinu verður [USB Quick Charge hack](https://fabacademy.org/2018/labs/fablabulb/students/nicolas-decoster/alumnus/projects/qc/){:rel="nofollow"} rafrás sem gerir þér kleift að velja spennu fyrir tækið. Ef 5V spenna er nóg þá þarftu ekki USB Quick Charge hack rafrásina.
 
 ###### Batterí
 
@@ -160,13 +160,13 @@ Brettið fæst á [Amazon](https://www.amazon.com/JUZITAO-Trigger-Charger-Suppor
 
 Fab Lab Inventory er sett af vélum og íhlutum sem á að vera til í hverri Fab Lab smiðju. Mikil hugsun hefur farið í íhlutavalið til að bjóða upp á marga möguleika á eins einfaldan hátt og hægt er, og þannig að það sé hægt að endurtaka hlutina í öðrum smiðjum. Fab Lab Inventory er notaleg laug þar sem við lærum að synda. Í fjarska glittir í [órólegt](https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage){:rel="nofollow"} úthaf af rafeindaíhlutum þar sem er ýmislegt spennandi að sjá, en það getur auðveldlega gleypt byrjendur.
 
-Þegar þú ferð út fyrir Fab Lab Inventory þarftu þið að bjarga þér upp á eigin spýtur. Ég gerði það í mínu lokaverkefni og fór mjög varlega í það.
+Þegar þú ferð út fyrir Fab Lab Inventory þarftu að bjarga þér upp á eigin spýtur. Ég gerði það í mínu lokaverkefni og fór mjög varlega í það.
 
-Haustið þegar ég var að undirbúa mig fyrir Fab Academy hafði ég aldrei hannað rafrás, en ég gerði ráð fyrir að ég myndi læra nóg til að búa til rásirnar sem mig vantaði, svo lengi sem ég héldi mig við Fab Lab Inventory eða aðrar rásir með svipuð fótspor. Það gekk eftir. 
+Haustið þegar ég var að undirbúa mig fyrir Fab Academy hafði ég aldrei hannað rafrás, en ég gerði ráð fyrir að ég myndi læra nóg til að búa til rásirnar sem mig vantaði, svo lengi sem ég héldi mig við Fab Lab Inventory eða aðrar rásir með svipuð fótspor. Það gekk eftir.
 
 Gott er að nota SOIC og önnur fótspor með a.m.k. 0,4 mm á milli pinna, svo að 1/64" fræsitönnin komist á milli þeirra þegar þú fræsir rásina. Það er hægt að fræsa fínni rásir með V-tönn, en það getur verið snúið. Fíngerðasta rásin sem ég notaði var [DRV8313](https://www.digikey.com/en/products/detail/texas-instruments/DRV8313PWPR/3775439){:rel="nofollow"} mótorstýringin, sem er með HTSSOP fótspor. Ég held að það sé nokkurn veginn fíngerðasta fótspor sem er hægt að fræsa rás fyrir með góðu móti. Ég segi "með góðu móti". Ég gerði þó nokkrar litlar fræsitilraunir fyrst og fræsti síðan fimm heil bretti áður en eitt tókst; með síðustu V-tönninni sem við áttum.
 
-Það sem ég passaði upp á í lokaverkefninu var að velja örtölvur og aðrar IC rásir sem eru með Arduino library og góð sýnidæmi, svo að ég myndi ekki rekast á vegg í forrituninni. Þess vegna byggði ég [Baksabrettið](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/final-project/images/baksi_board.jpg){:rel="nofollow"} á [RGBB Modular Thing](https://github.com/modular-things/modular-things-circuits/tree/main/samd21/rgbb){:rel="nofollow"} og [SimpleFOC Mini](https://simplefoc.com/simplefoc_mini_product_v1){:rel="nofollow"}. Ég blandaði þessum rásum einfaldlega saman og bætti við nokkrum íhlutum. 
+Það sem ég passaði upp á í lokaverkefninu var að velja örtölvur og aðrar IC rásir sem eru með Arduino library og góð sýnidæmi, svo að ég myndi ekki rekast á vegg í forrituninni. Þess vegna byggði ég [Baksabrettið](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/final-project/images/baksi_board.jpg){:rel="nofollow"} á [RGBB Modular Thing](https://github.com/modular-things/modular-things-circuits/tree/main/samd21/rgbb){:rel="nofollow"} og [SimpleFOC Mini](https://simplefoc.com/simplefoc_mini_product_v1){:rel="nofollow"}. Ég blandaði þessum rásum einfaldlega saman og bætti við nokkrum íhlutum.
 
 Og ég bætti við breakout til að gefa mér aðgang að fleiri pinnum á örtölvunni, ef ég skyldi vilja bæta einhverjum fídusum við eftir á. Það gæti komið sér vel fyrir þig líka. [Breakout bretti](http://tatsuro.homma.fabcloud.io/fabacademy/tips/electronics_design/Attiny3216_breakout_board/){:rel="nofollow"} er prentplata þar sem maður tengir litlu pinnana á IC rás beint við stærri pinna sem er auðvelt að setja á brauðbretti eða tengja jumper víra við.
 
@@ -180,7 +180,7 @@ Og ég bætti við breakout til að gefa mér aðgang að fleiri pinnum á ört�
 
 #### Mekanískir íhlutir
 
-Tevélin sem við smíðuðum í Machine Week 2023 er byggð á [Beehive axes](https://gitlab.cba.mit.edu/quentinbolsee/beehive-axes){:rel="nofollow"} frá Quentin Bolsée: 
+Tevélin sem við smíðuðum í Machine Week 2023 er byggð á [Beehive axes](https://gitlab.cba.mit.edu/quentinbolsee/beehive-axes){:rel="nofollow"} frá Quentin Bolsée:
 
 <video controls width=100%>
         <source src="https://files.svavar.cc/fab/beehive-axes.mp4" type="video/mp4">
@@ -193,13 +193,13 @@ Til að byggja upp vélar úr nokkrum Modular Things getur komið sér vel að v
 
 Ég pantaði ýmislegt fleira fyrir Machine Week en þurfti ekki að nota það. [Þetta sett](https://www.amazon.com/gp/product/B08NZSX5FR/ref=ppx_od_dt_b_asin_title_s08?ie=UTF8&psc=1){:rel="nofollow"} bíður betri tíma. Kannski viljið þið nota það í Machine Week 2025.
 
-Ég reyndi að panta skrúfulagerinn i Fab Lab Inventory hjá McMaster-Carr en fékk neitun frá fyrirtækinu. Ég mátti ekki panta frá Íslandi. Mjög óvenjulegt. En þá fann ég íhlutina bara miklu ódýrari á Aliexpress og þeir hafa komið sér mjög vel. Í inventoryinu eru bara 3 mm skrúfur en ég pantaði fleiri stærðir til að geta líka gert við ýmsa hluti sem koma á Reddingakaffið.
+Ég reyndi að panta skrúfulagerinn í Fab Lab Inventory hjá McMaster-Carr en fékk neitun frá fyrirtækinu. Ég mátti ekki panta frá Íslandi. Mjög óvenjulegt. En þá fann ég íhlutina bara miklu ódýrari á Aliexpress og þeir hafa komið sér mjög vel. Í inventoryinu eru bara 3 mm skrúfur en ég pantaði fleiri stærðir til að geta líka gert við ýmsa hluti sem koma á Reddingarkaffið.
 
 Hér er skrúfupöntunin:
 ![Skrúfur](https://files.svavar.cc/fab/aliexpress_skrufur.pdf){ type=application/pdf style="min-height:600px;width:100%" }
 [Skrúfupöntunin](https://files.svavar.cc/fab/aliexpress_skrufur.pdf){:rel="nofollow"}
 
-Þið þurfið kannski ekki allt þetta, en þetta er sáraódýrt og það er gott að panta núna strax, því að það tekur sinn tíma fyrir pakka að komast hingað með ódýrustu týpu af póstsendingu frá Kína. 
+Þið þurfið kannski ekki allt þetta, en þetta er sáraódýrt og það er gott að panta núna strax, því að það tekur sinn tíma fyrir pakka að komast hingað með ódýrustu týpu af póstsendingu frá Kína.
 
 Til að koma í veg fyrir að vera með margar lengdir af skrúfum í sama þvermáli þá reyndi ég að panta þær lengstu sem ég fann og síðan hef ég sagað af endunum á þeim og slípað, til að fá þær í réttar lengdir. Það er góð aðferð fyrir 3 mm skrúfurnar. Mjórri skrúfurnar klippi ég einfaldlega í sundur með [svona græju](https://www.amazon.com/Klein-Tools-1010-Crimper-Stripper/dp/B0000302WX){:rel="nofollow"} og slípa síðan endann.
 
@@ -219,7 +219,7 @@ Til að koma í veg fyrir að vera með margar lengdir af skrúfum í sama þver
 
 Það virkar líka vel að nota [machinable wax](https://www.google.com/search?q=blue+machinable+wax&client=firefox-b-lm&sca_esv=bb95822eb3978ce5&ei=vTg3Z56MLJm3hbIPpY2-2Qw&ved=0ahUKEwje3rPspd6JAxWZW0EAHaWGL8sQ4dUDCA8&uact=5&oq=blue+machinable+wax&gs_lp=Egxnd3Mtd2l6LXNlcnAiE2JsdWUgbWFjaGluYWJsZSB3YXgyBBAAGB4yCBAAGIAEGKIEMggQABiABBiiBDIIEAAYgAQYogRI5RpQjwlYpRlwBHgBkAEAmAF4oAHFB6oBAzIuN7gBA8gBAPgBAZgCDKAC_wbCAgoQABiwAxjWBBhHwgIGEAAYBxgewgIKECEYoAEYwwQYCpgDAIgGAZAGCJIHAzYuNqAHoRc&sclient=gws-wiz-serp){:rel="nofollow"}. Það þarf að spyrja einhvern annan en mig um hvar er best að kaupa það.
 
-Fyrir Molding and Casting vikuna lagði ég mikið á mig til að útvega sílíkonið og pólýúretanið sem er mælt með í Guerilla Guide to CNC and Resing Casting, en í Fab Lab Reykjavík eru þau farin að panta hjá Kemi (minnir mig) og þau efni eru víst þrusugóð líka. Ég hugsa að ég myndi kaupa þar næst sjálfur.
+Fyrir Molding and Casting vikuna lagði ég mikið á mig til að útvega sílíkonið og pólýúretanið sem er mælt með í Guerilla Guide to CNC and Resin Casting, en í Fab Lab Reykjavík eru þau farin að panta hjá Kemi (minnir mig) og þau efni eru víst þrusugóð líka. Ég hugsa að ég myndi kaupa þar næst sjálfur.
 
 ## Næsta vika
 

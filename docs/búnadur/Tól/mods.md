@@ -42,5 +42,5 @@ Installing locally mods is only recommended for offline ussage or local developm
 
 After that, to run `mods` locally
 
-- Run `bash mods` in a terminal inside the `mods` directory. It will start the https server and open a web browser with mods https://localhost.8081 in it.  
+- Run `bash mods` in a terminal inside the `mods` directory. It will start the https server and open a web browser with mods https://localhost.8081 in it.
 

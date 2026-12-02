@@ -1,7 +1,7 @@
 # Verð á efni
 
-Aðgangur að Fab Lab Ísafirði er öllum að kostnaðarlausu.<br> Engin gjöld eru innheimt af notkun tölva né annara tækja.<br>
-Hinsvegar eru rukkuð efnisgjöld, verð á helstu hráefnum má sjá hér að neðan:
+Aðgangur að Fab Lab Ísafirði er öllum að kostnaðarlausu.<br> Engin gjöld eru innheimt af notkun tölva né annarra tækja.<br>
+Hins vegar eru rukkuð efnisgjöld, verð á helstu hráefnum má sjá hér að neðan:
 
 ![efni](../assets/img/annad/efni.jpg){: style="height:60%;width:60%"}
 
@@ -9,24 +9,24 @@ Hinsvegar eru rukkuð efnisgjöld, verð á helstu hráefnum má sjá hér að n
 
 ## Vínyll
 
-|    Efni    | tegund  |   Verð    |
+|    Efni    | Tegund  |   Verð    |
 | :--------: | :-----: | :-------: |
-| Vínilfilma | cast777 | 1500 kr/m |
+| Vínylfilma | cast777 | 1500 kr/m |
 
 ---
 
-## Laser plötur
+## Laserplötur
 
-| þykt |    efni    |  verð  |
+| Þykkt |    Efni    |  Verð  |
 | :--: | :--------: | :----: |
-| 3mm  | plexyplata | 2500kr |
-| 5mm  | plexyplata | 3500kr |
+| 3 mm  | plexyplata | 2500 kr |
+| 5 mm  | plexyplata | 3500 kr |
 
 ---
 
 ## 3D prentun
 
-_50 kr start gjald_
+_50 kr startgjald_
 
 | Efni  |   Verð   |
 | :---: | :------: |
@@ -44,7 +44,7 @@ _50 kr start gjald_
 | :--------: | :----: |
 | Koparplata | 500 kr |
 
-_Til að viðhalda fræsitönnum tökum við 500/klst. ef eigin fræsitennur eru nottaðar er ekkert gjald._
+_Til að viðhalda fræsitönnum tökum við 500/klst. Ef eigin fræsitennur eru notaðar er ekkert gjald._
 
 ---
 
@@ -69,11 +69,11 @@ Verð á DigiKey: $4,70 eða um 650 kr.
 
 ---
 
-## Stór fræsivél (Shopbot)
+## Stór fræsivél (ShopBot)
 
 Fer eftir verkefnum, notendur Fab Lab geta komið með eigin efni í samráði við starfsmenn.
 
-Til að viðhalda fræsitönnum er 1000kr gjald / klst.
+Til að viðhalda fræsitönnum er 1000 kr gjald / klst.
 
 Ef eigin fræsitennur eru notaðar er ekkert gjald.
 

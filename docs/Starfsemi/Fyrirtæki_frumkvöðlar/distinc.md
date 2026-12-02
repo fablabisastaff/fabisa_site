@@ -1,4 +1,4 @@
-# DistInc - Staðbundið Frumkvöðlasetur
+# DistInc - Staðbundið frumkvöðlasetur
 
 **DistInc** (Distributed Incubator) er nýtt prógramm sem miðar að því að tengja saman frumkvöðlastarfsemi í Fab Lab smiðjum um allan heim. Þetta frumkvöðlasetur býður frumkvöðlum á svæðinu upp á tækifæri til að vinna með alþjóðlegu neti Fab Labs og nýta sér þekkingu, stuðning og tæki sem dreifast um heiminn.
 

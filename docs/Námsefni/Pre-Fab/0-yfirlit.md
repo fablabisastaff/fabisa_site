@@ -20,7 +20,7 @@ Högni Friðriksson
 
 ## Lýsing
 
-Nemandi í Fab Academy þarf að prófa ansi marga hluti í fyrsta skipti á örstuttum tíma. Til þess að það verði ekki of yfirþyrmandi er gott að kynnast ákveðnum þáttum áður en námskeiðið sjálft hefst. 
+Nemandi í Fab Academy þarf að prófa ansi marga hluti í fyrsta skipti á örstuttum tíma. Til þess að það verði ekki of yfirþyrmandi er gott að kynnast ákveðnum þáttum áður en námskeiðið sjálft hefst.
 
 Ég set upp þetta óformlega undirbúningsnámskeið vegna þess að ég fékk óformlegan undirbúning úr þremur áttum áður en ég fór í Fab Academy 2023 og það hjálpaði mér mikið. [Hafliði](http://archive.fabacademy.org/fabacademy2016/fablabreykjavik/students/272/index.html){:rel="nofollow"} hjálpaði mér að búa til mína fyrstu rafrás, [Doddi](https://fabacademy.org/archives/2015/eu/students/gunnarsson.thorarinn_b.b/about.html){:rel="nofollow"} kenndi mér að fræsa með ShopBot og [Árni](https://fabacademy.org/2022/labs/isafjordur/students/arni-bjornsson/about/){:rel="nofollow"} hjálpaði mér að setja upp heimasíðu. Ég vil að tilvonandi nemendur fái svipaðan undirbúning.
 
@@ -61,7 +61,7 @@ Skoðaðu hvað [Hiroe gerði til að undirbúa sig](https://fabacademy.org/2023
 >- If there is something you don't know or have trouble with, look it up on a website, video, course, or by yourself.
 >- When things don't go well, make some hypotheses, investigate them, and try to deal with them by yourself.
 >- Theoretically explain and seek advice on something you just can't figure out.
->  * Explain what you have researched, your hypothesis, your response, and the details of the error in a theoretical manner. 
+>  * Explain what you have researched, your hypothesis, your response, and the details of the error in a theoretical manner.
 
 
 ### Francisco Sanchez Arroyo
@@ -99,9 +99,9 @@ Til að gefa hugmynd um umfang lokaverkefnisins í Fab Academy gef ég [Árna](h
 >
 >Previously I’ve learned the importance of planning. Programming a function takes hardly no time at all, if you have already planned on what it should do, how, why, when and what for. This applies to all designs. This fact worked in my favour, I’m happy to report that most of the time, my designs at least kind of work OK, minimizing horrible late realizations of errors.
 >
->If you are a current student reading this, good luck and have fun! It’s a project, it’s not the single solution to all of the worlds problems, that comes later! ;) 
+>If you are a current student reading this, good luck and have fun! It’s a project, it’s not the single solution to all of the worlds problems, that comes later! ;)
 
-Þess vegna mæli ég með að tilvonandi Fab Academy nemendur finni sér nokkrar hugmyndir að lokaverkefni núna og skoði síðan kröfurnar í Fab Academy og velji eina hugmynd til að vinna með. Síðan er gott að panta strax helstu íhluti í verkefnið og það er sterkur leikur að prófa íhlutinn sem mesta óvissan ríkir um áður en námskeiðið byrjar í janúar. 
+Þess vegna mæli ég með að tilvonandi Fab Academy nemendur finni sér nokkrar hugmyndir að lokaverkefni núna og skoði síðan kröfurnar í Fab Academy og velji eina hugmynd til að vinna með. Síðan er gott að panta strax helstu íhluti í verkefnið og það er sterkur leikur að prófa íhlutinn sem mesta óvissan ríkir um áður en námskeiðið byrjar í janúar.
 
 Hjá mér var það stýring fyrir burstalausa mótora. Ég vissi ekkert um þær og í grúskinu mínu haustið fyrir Fab Academy kom í ljós að af öllum rafmagnsmótorum er flóknast að stýra burstalausum mótorum! Ég þurfti að prófa þrjár mótorstýringar, allar pantaðar frá mismunandi stöðum, áður en ég fann eina sem virkaði. Síðan notaði ég [þá fimmtu](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/final-project/motor_control.html){:rel="nofollow"}, sem var smærri og háþróaðri, í lokaverkefnið. [Andri](https://fabacademy.org/2023/labs/akureyri/students/andri-semundsson/index.html){:rel="nofollow"} lenti í því að [LED skjár](https://www.adafruit.com/product/3649){:rel="nofollow"} sem hann ætlaði að nota í lokaverkefnið sitt kom bilaður frá framleiðandanum og hann þurfti því að skipta snarlega um lokaverkefni. Í öllum Fab Academy lokaverkefnum verður eitthvað sem virkar ekki og það er best að komast að því hvað það er sem allra fyrst.
 

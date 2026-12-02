@@ -62,7 +62,7 @@ Doddi útbjó góða kynningu á Git fyrir ykkur:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/sRx585XjQrE?si=pqZdQVjY_Cb9UtsI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Myndir og myndbönd 
+## Myndir og myndbönd
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/hpqzA3OpYOs?si=gj5rvKdwGXEiRIdZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
