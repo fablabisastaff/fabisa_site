@@ -8,11 +8,13 @@ hide:
 
 ---
 
-Fab Lab Ísafjörður er tveggja manneskna teymi sem leggur áherslu á nýsköpun, sköpun, hönnun, framkvæmd og stuðning við menntakerfið, atvinnulífið, frumkvöðla og samfélagið í gegnum stafræna framleiðslutækni.<br> 
+Fab Lab Ísafjörður er tveggja manna teymi sem leggur áherslu á nýsköpun, sköpun, hönnun, framkvæmd og stuðning við menntakerfið, atvinnulífið, frumkvöðla og samfélagið í gegnum stafræna framleiðslutækni.<br> 
 
 Þórarinn Bjartur Breiðfjörð, forstöðumaður smiðjunnar, leiðir starfsemina, ásamt því að styðja notendur við fjölbreytt verkefni. <br> 
 
 Svavar Konráðsson er verkefnastjóri og kemur með reynslu sína í vélaverkfræði og frumkvöðlastarfsemi inn í smiðjuna. Hann hefur unnið að mörgum nýsköpunarverkefnum, þar á meðal 3D-prentun og hönnun báta.
+
+![Starfsfólk Fab Lab Ísafjarðar](../assets/img/images/starfsfolk/team_fabisa.jpeg){ align=center style="width:70%" }
 
 ## Staðsetning, tölvupóstur og símanúmer smiðjunar
 
@@ -47,10 +49,9 @@ Torfnes, 400 Ísafjörður · info hjá fabisa.is · [+354 450 4408](tel:+354450
 
     ---
 
-    ![tbbg oulu](https://scontent-lhr6-1.xx.fbcdn.net/v/t1.18169-9/26239431_10156901307507195_6655825369588295869_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=13d280&_nc_ohc=a2kTJ6tjdSAQ7kNvgGejXCD&_nc_ht=scontent-lhr6-1.xx&oh=00_AYAnSKtStPYRN_rRCRXIEBDxHFGyJXM1_PdOUCPfFa7NqA&oe=671BFB1C)
-    ![tbbg epoxy](https://fabacademy.org/archives/2015/eu/students/gunnarsson.thorarinn_b.b/images/week13/img16w13.JPG)
-    ![tbbg startup](https://scontent-lhr8-2.xx.fbcdn.net/v/t1.6435-9/64501840_2060863974023451_4801010113865318400_n.jpg?stp=dst-jpg_s960x960&_nc_cat=103&ccb=1-7&_nc_sid=13d280&_nc_ohc=MgSd7OINuEoQ7kNvgF_0Nfp&_nc_ht=scontent-lhr8-2.xx&_nc_gid=Aq2i6ze-C447VlYwmMWfgl6&oh=00_AYC8W3fWHK3e5tLcn_h6WARlZrJpxd2PB7D09hgHk3vbzg&oe=671C1830)
-
+    ![Lóðun á rafrás í lest](../assets/img/images/starfsfolk/tbbg_soldering.jpg)
+    ![Kynning í Fab Lab León](../assets/img/images/starfsfolk/tbbg_leon.jpg)
+    ![Vinna með epoxy í Fab Academy 2015](../assets/img/images/starfsfolk/tbbg_epoxy.jpg)
 
 
 -   :elephant:{ .lg .middle } __Svavar Konráðsson - Verkefnastjóri__
