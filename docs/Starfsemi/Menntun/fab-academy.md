@@ -15,7 +15,7 @@ Námið býður upp á ómetanlegt tækifæri til að læra um stafræna framlei
 
 ## Námið
 
-Fab Academy er kennt af prófessor [Neil Gershenfeld](https://youtu.be/YDjOS0VHEr4?si=2sQuaMQ6Kqwayp7G), forstöðumanni Center for Bits and Atoms í MIT háskólanum í Boston. Auk þess eru margir gestafyrirlestrar og staðbundnir leiðbeinendur. Námið fer fram frá janúar til júní ár hvert og sameinar verklega reynslu og fjarkennslu með alþjóðlegum tengslum við Fab Lab smiðjur um allan heim.
+Fab Academy er kennt af prófessor [Neil Gershenfeld](https://youtu.be/YDjOS0VHEr4), forstöðumanni Center for Bits and Atoms við MIT í Cambridge í Massachusetts. Auk þess eru margir gestafyrirlestrar og staðbundnir leiðbeinendur. Námið fer fram frá janúar til júní ár hvert og sameinar verklega reynslu og fjarkennslu með alþjóðlegum tengslum við Fab Lab smiðjur um allan heim.
 
 ## Fab Academy - Námsvikur
 
@@ -42,20 +42,24 @@ Fab Academy er sex mánaða alþjóðlegt nám þar sem hver vika er tileinkuð 
 1. Uppfinningar og tekjur
 1. Kynningar lokaverkefna
 
-Útskriftin verður á alþjóðlegu FAB25 ráðstefnunni í Tékklandi 4.-11. júlí 2025.
+Útskriftin árið 2025 fór fram á alþjóðlegu FAB25 ráðstefnunni í Tékklandi.
 
 ## Undirbúðu þig fyrir störf framtíðarinnar
 
+<!--
 <video controls width=100%>
     <source src="https://files.svavar.cc/fab/edwin-dertien-describes-fab-academy.mp4" type="video/mp4">
 </video>
+-->
 
 Nemendur Fab Academy fá mikilvæg tækifæri til að koma sér á framfæri með þekkingu sem nýtist í störf framtíðarinnar, hvort sem það er á sviði nýsköpunar, tækni, lista, verkfræði, rafmagns- eða tölvunarfræði, eða skapandi greinum.
 
 ### Alþjóðleg þátttaka
 
+<!--
 <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 70.7812%;"><iframe src="https://heyzine.com/flip-book/a44f9511b6.html" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe></div>
+-->
 
 Á hverju ári taka hundruð nemenda um allan heim þátt í Fab Academy. Árið 2023 tóku um 270 nemendur þátt í 74 Fab Lab smiðjum víða um heim, þar á meðal í Fab Lab Ísafirði. Með alþjóðlegu neti Fab Lab smiðja, sem spanna borgir eins og Boston, Barcelona, Amsterdam og fleiri, getur þú orðið hluti af þessari spennandi þróun í stafrænni framleiðslu.
 
-Nánari upplýsingar um Fab Academy má finna á [heimasíðu Fab Academy](http://fabacademy.org/){:rel="nofollow"}.
+Nánari upplýsingar um Fab Academy má finna á [heimasíðu Fab Academy](https://fabacademy.org/).
