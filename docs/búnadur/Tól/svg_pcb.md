@@ -13,7 +13,7 @@ Describing the board as code clearly shows you the relation between components a
 
 The left pane is a full js editor and the right pane is the generated svg:
 
-![svg pcb](https://leomcelroy.com/svg-pcb-website/assets/home_screenshot.pnghttps://leomcelroy.com/svg-pcb-website/assets/home_screenshot.png)
+![svg pcb](https://leomcelroy.com/svg-pcb-website/assets/home_screenshot.png)
 
 The svg file can be used as a mask for an etching process. Alternatively, you could mill the board by first converting the svg to gcode instructions for a CNC milling machine. This is easily done with mods:
 
