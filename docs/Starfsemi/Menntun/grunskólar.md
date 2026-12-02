@@ -3,12 +3,20 @@
 í kring um fab lab smiðjuna eru 6 grunskólar. Öll skólum býðst að koma reglulega með nemenda hópa til kennslu.
 Smiðjan hefur þá séð um að þjálfa kennara og leiða kennara í ggn um kennsluna.
 
+<div class="grid fl-gallery" markdown>
+
+![Nemendur í heimsókn í Fab Lab](../../assets/img/menntun/grunnskoli_kennsla.jpg)
+
+![Nemendur vinna við stafræna hönnun](../../assets/img/menntun/grunnskoli_honnun.jpg)
+
+![Nemendur skoða rafeindabúnað](../../assets/img/menntun/grunnskoli_rafeindataekni.jpg)
+
+</div>
 
 ## Kennsla
 
 Grunnskólanámið miðar að því að vekja áhuga ungra nemenda á tækni og sköpun, með því að láta þá taka virkan þátt í skapandi og verklegum verkefnum.
 
-![grunskoli](https://scontent-lhr6-2.xx.fbcdn.net/v/t1.6435-9/132651047_3990424784379669_1492732421349866790_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=13d280&_nc_ohc=dMwEii9jnk0Q7kNvgGdJ1XZ&_nc_ht=scontent-lhr6-2.xx&_nc_gid=ANeN2h79z2jGG04acYwnbVV&oh=00_AYD18FkMoAkS_K5264Qyd-ts0rJiRX46SMvfTh7AJjoG5A&oe=6724BDD7)
 
 Nemendur læra að nota tæki eins og:
 
