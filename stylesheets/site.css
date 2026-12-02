@@ -728,3 +728,15 @@ a[href="https://fablabisafjordur.github.io/docs/"]::after {
   font-size: 0.85em;
   color: var(--md-default-fg-color--light);
 }
+
+/* Responsive photo gallery */
+.md-typeset .grid.fl-gallery {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+
+.md-typeset .fl-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
