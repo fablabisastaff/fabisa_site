@@ -4,7 +4,7 @@
 
 [Fabmennt](https://www.fabmennt.com/){ .md-button }
 
-## 3D teikning
+## 3D-teikning
 
 [Tinkercad](https://www.tinkercad.com/joinclass/JUKS96Y9E){ .md-button }
 

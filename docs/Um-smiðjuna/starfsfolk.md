@@ -45,7 +45,7 @@ Torfnes, 400 Ísafjörður · info hjá fabisa.is · [+354 450 4408](tel:+354450
 
     [:octicons-arrow-right-24: linkedin](https://www.linkedin.com/in/hanndoddi/)
 
-    Þórarinn lauk sveinsprófi í rafeindavirkjun 2009 og lauk Fab Akademíunni 2015 og hefur verið virkur leiðbeinandi fyrir nemendur um allt land og líka leiðbeint nemendum utanlands. Hann hefur starfað í smiðjunni síðan 2014. Þórarinn er sérlega góður í bilanagreiningu og er með víðtæka yfirsýn yfir nýsköpunarumhverfið í landinu.
+    Þórarinn lauk sveinsprófi í rafeindavirkjun 2009 og lauk Fab Academy 2015 og hefur verið virkur leiðbeinandi fyrir nemendur um allt land og líka leiðbeint nemendum utanlands. Hann hefur starfað í smiðjunni síðan 2014. Þórarinn er sérlega góður í bilanagreiningu og er með víðtæka yfirsýn yfir nýsköpunarumhverfið í landinu.
 
     ---
 
@@ -72,7 +72,7 @@ Torfnes, 400 Ísafjörður · info hjá fabisa.is · [+354 450 4408](tel:+354450
 
     [:octicons-arrow-right-24: linkedin](https://www.linkedin.com/in/svavarkonradsson/)
 
-    Svavar er vélaverkfræðingur og lauk Fab Akademíunni 2023 og stefnir á að verða leiðbeinandi í Fab Akademíunni. Hann hefur starfað í smiðjunni síðan 2021. Svavar hefur góða þekkingu á CAD hönnun. <br> Hann er einn sá aðili sem kom Team Spark af stað 2012 og stofnaði 3D-prentun 2015.
+    Svavar er vélaverkfræðingur og lauk Fab Academy 2023 og stefnir á að verða leiðbeinandi í Fab Academy. Hann hefur starfað í smiðjunni síðan 2021. Svavar hefur góða þekkingu á CAD-hönnun. <br> Hann er einn sá aðili sem kom Team Spark af stað 2012 og stofnaði 3D-prentun 2015.
 
 
     ---

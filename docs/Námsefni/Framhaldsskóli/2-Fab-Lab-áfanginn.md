@@ -4,7 +4,7 @@
 
 [Fabmennt](https://www.fabmennt.com/){ .md-button }
 
-## 3D hönnun
+## 3D-hönnun
 
 Hér opnið þið Tinkercad:
 

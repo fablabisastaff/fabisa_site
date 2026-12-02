@@ -11,7 +11,7 @@ Hins vegar eru rukkuð efnisgjöld, verð á helstu hráefnum má sjá hér að 
 
 |    Efni    | Tegund  |   Verð    |
 | :--------: | :-----: | :-------: |
-| Vínylfilma | cast777 | 1500 kr/m |
+| Vínylfilma | cast777 | 1500 kr./m |
 
 ---
 
@@ -19,32 +19,32 @@ Hins vegar eru rukkuð efnisgjöld, verð á helstu hráefnum má sjá hér að 
 
 | Þykkt |    Efni    |  Verð  |
 | :--: | :--------: | :----: |
-| 3 mm  | plexyplata | 2500 kr |
-| 5 mm  | plexyplata | 3500 kr |
+| 3 mm  | akrýlplata | 2500 kr. |
+| 5 mm  | akrýlplata | 3500 kr. |
 
 ---
 
-## 3D prentun
+## 3D-prentun
 
-_50 kr startgjald_
+_50 kr. startgjald_
 
 | Efni  |   Verð   |
 | :---: | :------: |
-|  PLA  | 15 kr/gr |
-| HTPLA | 15 kr/gr |
-| PETG  | 15 kr/gr |
-|  TPU  | 20 kr/gr |
-|  ABS  | 10 kr/gr |
+|  PLA  | 15 kr./g |
+| HTPLA | 15 kr./g |
+| PETG  | 15 kr./g |
+|  TPU  | 20 kr./g |
+|  ABS  | 10 kr./g |
 
 ---
 
-## Rafrásarfræs
+## Rafrásafræsing
 
 |    Efni    |  Verð  |
 | :--------: | :----: |
-| Koparplata | 500 kr |
+| Koparplata | 500 kr. |
 
-_Til að viðhalda fræsitönnum tökum við 500/klst. Ef eigin fræsitennur eru notaðar er ekkert gjald._
+_Til að viðhalda fræsitönnum tökum við 500 kr./klst. Ef eigin fræsitennur eru notaðar er ekkert gjald._
 
 ---
 
@@ -73,7 +73,7 @@ Verð á DigiKey: $4,70 eða um 650 kr.
 
 Fer eftir verkefnum, notendur Fab Lab geta komið með eigin efni í samráði við starfsmenn.
 
-Til að viðhalda fræsitönnum er 1000 kr gjald / klst.
+Til að viðhalda fræsitönnum tökum við 1000 kr./klst.
 
 Ef eigin fræsitennur eru notaðar er ekkert gjald.
 

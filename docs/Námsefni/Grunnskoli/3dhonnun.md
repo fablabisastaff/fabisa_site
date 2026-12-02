@@ -1,4 +1,4 @@
-# 3D hönnun
+# 3D-hönnun
 
 Tinkercad
 
@@ -69,9 +69,9 @@ Tannhjól:
 
 
 
-## Leiðbeiningar fyrir 3D prentara
+## Leiðbeiningar fyrir 3D-prentara
 
-Hér eru leiðbeiningar til að 3D prenta hlutina þegar þeir eru tilbúnir.
+Hér eru leiðbeiningar til að 3D-prenta hlutina þegar þeir eru tilbúnir.
 
 ### Leiðbeiningar Cura
 

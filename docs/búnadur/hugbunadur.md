@@ -68,7 +68,7 @@ Forrit til að hanna rafrásir, prófa þær í tölvunni og skoða merki.
 
 -   ### KiCad ![](../assets/img/hugbun/logos/kicad.svg)
 
-    Forrit til að teikna rafrásir og hanna rafrásaplötur. Við notum það mikið, meðal annars til að fræsa rafrásir í smiðjunni.
+    Forrit til að teikna rafrásir og hanna prentplötur. Við notum það mikið, meðal annars til að fræsa rafrásir í smiðjunni.
 
     Opinn hugbúnaður · [kicad.org](https://www.kicad.org/)
 

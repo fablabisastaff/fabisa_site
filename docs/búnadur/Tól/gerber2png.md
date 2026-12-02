@@ -1,6 +1,6 @@
-# Gerber 2 png
+# gerber2png
 
-Verkfæri sem gerir okkur kleift að taka gerber skrá úr KiCad og breyta í PNG mynd sem við notum til að fræsa rafrásir.
+Verkfæri sem gerir okkur kleift að taka Gerber-skrá úr KiCad og breyta í PNG-mynd sem við notum til að fræsa rafrásir.
 
 
 [Hlekkur á gerber2png](https://gerber2png.fablabkerala.in/){:rel="nofollow"}

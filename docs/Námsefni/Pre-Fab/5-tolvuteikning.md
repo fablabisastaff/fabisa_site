@@ -10,7 +10,7 @@ Eitt af því sem Fab Academy nemendur eiga í mestum vandræðum með, en gefur
 
 ## FreeCAD
 
-Í þessari viku finnst mér mikilvægast að kynna málsetningar og skorður fyrir ykkur í CAD forriti. Þetta eru nauðsynleg verkfæri til að teikna nákvæma hluti og það tekur tíma að ná tökum á þeim.
+Í þessari viku finnst mér mikilvægast að kynna málsetningar og skorður fyrir ykkur í CAD-forriti. Þetta eru nauðsynleg verkfæri til að teikna nákvæma hluti og það tekur tíma að ná tökum á þeim.
 
 ### Stillingar
 
@@ -72,7 +72,7 @@ Til að hætta í skipun er nóg að hægrismella hvar sem er í skissunni.
 Verkefnið ykkar er að teikna helming af handfangi fyrir stimpil í Sketcher og nota síðan Revolve til að búa til þrívíðan hlut:
 
 ![Stimpilhandfang - skissa](images/stimpilhandfang-skissa.png)
-*Ég mæli með að teikna á framplanið (XZ planið). Það þarf síðan að gera smátrikk til að fá samfellda hálfkúlu ofan á handfangið. Teiknið lárétta línu út frá efsta boganum og gerið bogann tangent við hana. Til þess að þessi aukalína verði ekki tekin með í Revolve skipuninni þá þarf að [breyta henni í hjálparlínu](https://wiki.freecad.org/Sketcher_ToggleConstruction).*
+*Ég mæli með að teikna á framplanið (XZ-planið). Það þarf síðan að gera smátrikk til að fá samfellda hálfkúlu ofan á handfangið. Teiknið lárétta línu út frá efsta boganum og gerið bogann tangent við hana. Til þess að þessi aukalína verði ekki tekin með í Revolve skipuninni þá þarf að [breyta henni í hjálparlínu](https://wiki.freecad.org/Sketcher_ToggleConstruction).*
 
 Eitt ráð: Þegar þið sláið inn tölu getið þið valið töluna með músinni og skrollað til að hækka hana og lækka. Þið getið líka slegið inn reikningsdæmi og látið FreeCAD leysa úr þeim fyrir ykkur.
 
@@ -91,13 +91,13 @@ Ef þú vilt birta módelið á heimasíðu:
 
 ### CAM workbench
 
-FreeCAD er ansi öflugt forrit! Það er hægt að nota CAM workbench í FreeCAD til að útbúa G-kóða til að stýra ShopBot fræsinum út frá tvívíðri teikningu eða þrívíðu módeli:
+FreeCAD er ansi öflugt forrit! Það er hægt að nota CAM workbench í FreeCAD til að útbúa G-kóða til að stýra ShopBot fræsaranum út frá tvívíðri teikningu eða þrívíðu módeli:
 
 <video controls width=100%>
         <source src="https://files.svavar.cc/fab/freecad-cam-workbench.mp4" type="video/mp4">
 </video>
 
-VCarve Pro verður alltaf þægilegast. En CAM workbench í FreeCAD og CAM umhverfið í Fusion geta gert allt það sama og meira til. Þessi forrit geta tekið við þegar þið eruð tilbúin í að fara upp á næsta stig. [Jón Þór Sigurðsson](http://fabacademy.org/2018/labs/fablabreykjavik/students/jonthor-sigurdsson/about.html) veit allt um Fusion CAM.
+VCarve Pro verður alltaf þægilegast. En CAM workbench í FreeCAD og CAM-umhverfið í Fusion geta gert allt það sama og meira til. Þessi forrit geta tekið við þegar þið eruð tilbúin í að fara upp á næsta stig. [Jón Þór Sigurðsson](http://fabacademy.org/2018/labs/fablabreykjavik/students/jonthor-sigurdsson/about.html) veit allt um Fusion CAM.
 
 ## Inkscape
 

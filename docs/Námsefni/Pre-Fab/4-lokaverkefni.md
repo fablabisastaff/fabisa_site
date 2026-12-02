@@ -46,7 +46,7 @@ Traustar:
 - ATtiny412 er afar ódýr örtölva sem leynir á sér. Hún hentar vel til að gera einn hlut. [Ég](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/assignments/week13.html){:rel="nofollow"}, [Hafey](https://fabacademy.org/2023/labs/isafjordur/students/hafey-hallgrimsdottir/week13.html){:rel="nofollow"} og [Andri](https://fabacademy.org/2023/labs/akureyri/students/andri-semundsson/pages/week13.html){:rel="nofollow"} notuðum ATtiny412 sýnidæmi frá Adrian Torres til að hanna bretti sem senda skilaboð sín á milli í Networking and Communications vikunni.
 - Þegar tengja á fleiri hluti við örtölvuna er hægt að nota ATtiny1614 eða ATtiny3226, sem eru með fleiri pinna og fídusa.
 - AVR128DB32 er ódýr en afar góð í að taka við mælingum frá analog skynjurum (er líklega með bestu analog-to-digital breytuna). Hér er [dæmi](http://www.ulisp.com/show?3I99) um rás sem byggir á AVR128 örtölvu með öðruvísi fótspor.
-- SAMD11 er nútímaleg ARM örtölva sem er hægt að tengja beint við USB, en það sem gerir henni erfitt fyrir er að hún fékk álíka lítið minni og ódýru ATtiny örtölvurnar. Forritapakkar (software libraries) nota annaðhvort ýmis trikk til að passa inn í takmarkanir ATtiny eða þeir eru skrifaðir fyrir öflugar ARM örtölvur og gera ráð fyrir nægu minni. Nemendur í Fab Academy hafa skrásett að minnið í SAMD11 sé fljótt að yfirfyllast ef maður bætir við einum eða tveimur forritapökkum t.d. til að stýra skjá eða Neopixel díóðum. Ef minnið yfirfyllist, þá er örtölvan orðin gagnslaus (þá þarf að minnka kóðann sem maður setur inn á hana til að fá hana til að virka). Bestu notin sem ég hef fundið fyrir SAMD11 er [SAMD11 dual serial](https://fabacademy.org/2020/labs/ulb/students/quentin-bolsee/projects/dual_serial/){:rel="nofollow"} frá Quentin Bolsée, sem má nota til að forrita ATtiny örtölvu og eiga í serial samskiptum við hana á sama tíma. Kannski er best að hugsa um SAMD11 sem ATtiny412 sem getur talað beint við USB. USB samskipti eru aðalatriðið; og það er gott að láta þessa örtölvu fá eitt tiltölulega einfalt verkefni (og nota bene: analog-to-digital breytan í henni er jafngóð og í SAMD21).
+- SAMD11 er nútímaleg ARM örtölva sem er hægt að tengja beint við USB, en það sem gerir henni erfitt fyrir er að hún fékk álíka lítið minni og ódýru ATtiny örtölvurnar. Forritapakkar (software libraries) nota annaðhvort ýmis trikk til að passa inn í takmarkanir ATtiny eða þeir eru skrifaðir fyrir öflugar ARM örtölvur og gera ráð fyrir nægu minni. Nemendur í Fab Academy hafa skrásett að minnið í SAMD11 sé fljótt að yfirfyllast ef maður bætir við einum eða tveimur forritapökkum t.d. til að stýra skjá eða Neopixel díóðum. Ef minnið yfirfyllist, þá er örtölvan orðin gagnslaus (þá þarf að minnka kóðann sem maður setur inn á hana til að fá hana til að virka). Bestu notin sem ég hef fundið fyrir SAMD11 er [SAMD11 dual serial](https://fabacademy.org/2020/labs/ulb/students/quentin-bolsee/projects/dual_serial/){:rel="nofollow"} frá Quentin Bolsée, sem má nota til að forrita ATtiny örtölvu og eiga í serial samskiptum við hana á sama tíma. Kannski er best að hugsa um SAMD11 sem ATtiny412 sem getur talað beint við USB. USB-samskipti eru aðalatriðið; og það er gott að láta þessa örtölvu fá eitt tiltölulega einfalt verkefni (og nota bene: analog-to-digital breytan í henni er jafngóð og í SAMD21).
 
 Öflugar:
 
@@ -61,9 +61,9 @@ Traustar:
 
 Ég er ansi hrifinn af [SAMD21](https://www.digikey.com/en/products/detail/microchip-technology/ATSAMD21E18A-AUT/4878871){:rel="nofollow"}. Að mínu mati er SAMD21 arftaki ATmega328P örtölvunnar sem er í Arduino Uno.
 
-ATmega328P getur ekki staðið ein og sér; hún þarf kristal til að nota sem klukku og hún þarf líka USB-to-serial converter til þess að hægt sé að forrita hana í gegnum USB tengi.
+ATmega328P getur ekki staðið ein og sér; hún þarf kristal til að nota sem klukku og hún þarf líka USB-to-serial converter til þess að hægt sé að forrita hana í gegnum USB-tengi.
 
-SAMD21 er miklu öflugri og þægilegri. Hún er með þetta allt innbyggt. SAMD21 getur staðið ein og sér; eina aukaskrefið sem bætist við þegar maður notar SAMD21 er að setja bootloader á hana með forritara. Eftir það er hægt að forrita hana beint í gegnum USB tengi, og hún styður bæði við Arduino IDE og MicroPython. Hún er líka með mjög góða analog-to-digital breytu, sem gerir allar mælingar með analog skynjurum betri.
+SAMD21 er miklu öflugri og þægilegri. Hún er með þetta allt innbyggt. SAMD21 getur staðið ein og sér; eina aukaskrefið sem bætist við þegar maður notar SAMD21 er að setja bootloader á hana með forritara. Eftir það er hægt að forrita hana beint í gegnum USB-tengi, og hún styður bæði við Arduino IDE og MicroPython. Hún er líka með mjög góða analog-to-digital breytu, sem gerir allar mælingar með analog skynjurum betri.
 
 En fyrst og fremst er það mest töff að nota örtölvuna eina og sér og setja hana á brettið.
 
@@ -88,7 +88,7 @@ En fyrst og fremst er það mest töff að nota örtölvuna eina og sér og setj
 
 Í [Neopixel Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels){:rel="nofollow"} stendur að hámarksstraumnotkun hverrar [Neopixel díóðu](https://www.digikey.com/en/products/detail/adafruit-industries-llc/3094/6058485){:rel="nofollow"} sé 60 milliamper.
 
-Samkvæmt því þá getur [þetta 3A USB hleðslutæki](https://kisildalur.is/category/46/products/3264){:rel="nofollow"} knúið allt að 50 Neopixels:
+Samkvæmt því þá getur [þetta 3A USB-hleðslutæki](https://kisildalur.is/category/46/products/3264){:rel="nofollow"} knúið allt að 50 Neopixels:
 
 $$\frac{3A}{0.06A}=50$$
 
@@ -112,7 +112,7 @@ Ef þú kaupir svona spennubreyti þá þarftu líka að kaupa [samsvarandi teng
 
 ###### Hleðslutæki með gamaldags USB-A tengi
 
-Minnstu og ódýrustu USB hleðslutækin gefa bara 1A; það er nóg til að knýja ca. 16 Neopixels. [Svoleiðis hleðslutæki](https://kisildalur.is/category/46/products/835) eru ofan í skúffum á eiginlega öllum heimilum.
+Minnstu og ódýrustu USB-hleðslutækin gefa bara 1A; það er nóg til að knýja ca. 16 Neopixels. [Svoleiðis hleðslutæki](https://kisildalur.is/category/46/products/835) eru ofan í skúffum á eiginlega öllum heimilum.
 
 Öflugri hleðslutæki:
 
@@ -148,7 +148,7 @@ Ef þú ætlar að nota íhlut sem þarf hærri spennu en 5V, þá geturðu feng
 
 ##### USB Power Delivery trigger bretti
 
-Góð leið til að fá háa spennu og mikið afl út úr USB hleðslutæki er að nota USB PD trigger bretti. Hér er eitt sem hefur verið [notað í Fab Lab netverkinu](https://fab.cba.mit.edu/classes/863.23/Harvard/people/Sophie/week10.html){:rel="nofollow"}, svo að ég hugsa að það sé í lagi:
+Góð leið til að fá háa spennu og mikið afl út úr USB-hleðslutæki er að nota USB PD trigger bretti. Hér er eitt sem hefur verið [notað í Fab Lab netverkinu](https://fab.cba.mit.edu/classes/863.23/Harvard/people/Sophie/week10.html){:rel="nofollow"}, svo að ég hugsa að það sé í lagi:
 
 ![](images/usb-pd-trigger.jpg){: style="width:50%"}
 
@@ -164,13 +164,13 @@ Fab Lab Inventory er sett af vélum og íhlutum sem á að vera til í hverri Fa
 
 Haustið þegar ég var að undirbúa mig fyrir Fab Academy hafði ég aldrei hannað rafrás, en ég gerði ráð fyrir að ég myndi læra nóg til að búa til rásirnar sem mig vantaði, svo lengi sem ég héldi mig við Fab Lab Inventory eða aðrar rásir með svipuð fótspor. Það gekk eftir.
 
-Gott er að nota SOIC og önnur fótspor með a.m.k. 0,4 mm á milli pinna, svo að 1/64" fræsitönnin komist á milli þeirra þegar þú fræsir rásina. Það er hægt að fræsa fínni rásir með V-tönn, en það getur verið snúið. Fíngerðasta rásin sem ég notaði var [DRV8313](https://www.digikey.com/en/products/detail/texas-instruments/DRV8313PWPR/3775439){:rel="nofollow"} mótorstýringin, sem er með HTSSOP fótspor. Ég held að það sé nokkurn veginn fíngerðasta fótspor sem er hægt að fræsa rás fyrir með góðu móti. Ég segi "með góðu móti". Ég gerði þó nokkrar litlar fræsitilraunir fyrst og fræsti síðan fimm heil bretti áður en eitt tókst; með síðustu V-tönninni sem við áttum.
+Gott er að nota SOIC og önnur fótspor með a.m.k. 0,4 mm á milli pinna, svo að 1/64" fræsitönnin komist á milli þeirra þegar þú fræsir rásina. Það er hægt að fræsa fínni rásir með V-tönn, en það getur verið snúið. Fíngerðasta rásin sem ég notaði var [DRV8313](https://www.digikey.com/en/products/detail/texas-instruments/DRV8313PWPR/3775439){:rel="nofollow"} mótorstýringin, sem er með HTSSOP-fótspor. Ég held að það sé nokkurn veginn fíngerðasta fótspor sem er hægt að fræsa rás fyrir með góðu móti. Ég segi "með góðu móti". Ég gerði þó nokkrar litlar fræsitilraunir fyrst og fræsti síðan fimm heil bretti áður en eitt tókst; með síðustu V-tönninni sem við áttum.
 
-Það sem ég passaði upp á í lokaverkefninu var að velja örtölvur og aðrar IC rásir sem eru með Arduino library og góð sýnidæmi, svo að ég myndi ekki rekast á vegg í forrituninni. Þess vegna byggði ég [Baksabrettið](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/final-project/images/baksi_board.jpg){:rel="nofollow"} á [RGBB Modular Thing](https://github.com/modular-things/modular-things-circuits/tree/main/samd21/rgbb){:rel="nofollow"} og [SimpleFOC Mini](https://simplefoc.com/simplefoc_mini_product_v1){:rel="nofollow"}. Ég blandaði þessum rásum einfaldlega saman og bætti við nokkrum íhlutum.
+Það sem ég passaði upp á í lokaverkefninu var að velja örtölvur og aðrar IC-rásir sem eru með Arduino library og góð sýnidæmi, svo að ég myndi ekki rekast á vegg í forrituninni. Þess vegna byggði ég [Baksabrettið](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/final-project/images/baksi_board.jpg){:rel="nofollow"} á [RGBB Modular Thing](https://github.com/modular-things/modular-things-circuits/tree/main/samd21/rgbb){:rel="nofollow"} og [SimpleFOC Mini](https://simplefoc.com/simplefoc_mini_product_v1){:rel="nofollow"}. Ég blandaði þessum rásum einfaldlega saman og bætti við nokkrum íhlutum.
 
-Og ég bætti við breakout til að gefa mér aðgang að fleiri pinnum á örtölvunni, ef ég skyldi vilja bæta einhverjum fídusum við eftir á. Það gæti komið sér vel fyrir þig líka. [Breakout bretti](http://tatsuro.homma.fabcloud.io/fabacademy/tips/electronics_design/Attiny3216_breakout_board/){:rel="nofollow"} er prentplata þar sem maður tengir litlu pinnana á IC rás beint við stærri pinna sem er auðvelt að setja á brauðbretti eða tengja jumper víra við.
+Og ég bætti við breakout til að gefa mér aðgang að fleiri pinnum á örtölvunni, ef ég skyldi vilja bæta einhverjum fídusum við eftir á. Það gæti komið sér vel fyrir þig líka. [Breakout bretti](http://tatsuro.homma.fabcloud.io/fabacademy/tips/electronics_design/Attiny3216_breakout_board/){:rel="nofollow"} er prentplata þar sem maður tengir litlu pinnana á IC-rás beint við stærri pinna sem er auðvelt að setja á brauðbretti eða tengja jumper víra við.
 
-Ég mæli með að eiga [SMD íhlutabók](https://www.amazon.com/gp/product/B0B2ZSXLV9/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&th=1){:rel="nofollow"}, ég hugsa að hún hafi nýst best af því sem ég hef keypt.
+Ég mæli með að eiga [SMD-íhlutabók](https://www.amazon.com/gp/product/B0B2ZSXLV9/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&th=1){:rel="nofollow"}, ég hugsa að hún hafi nýst best af því sem ég hef keypt.
 
 Það er gott að eiga til [Dupont Crimping Tool Kit](https://www.amazon.com/Taiss-Ratcheting-Connector-Crimping-Terminal/dp/B0B11RLGDZ?dib=eyJ2IjoiMSJ9.oFS4Q81DJYs7-i_dCxF6yaenan8mGInpQ-9nLW39hPmM4zlB54lZY9lXoBPbntVU7Awj7Cje1nAqnR2kl6MwLiCBx7K1rZtQxTpKqj9TnL_G4c8y_c3khhGjnpnlg433f9NHvR9m4s6bIwtdIJCibuLIlMLnqqwISJL8Sgpbv01LaX-HxmjNnXU1-a8UcTdt16snTtkyF8Pr1rXROLS9alLrILnsN4zbJsnNjrs1edbLKRVpiaoZWKJw_F34YQny59keQ2AI5asM8Vg3u2ZtV8_jEY8C5ytktjnwQHkou0g.7QLMkCh7OpB2R4GGlDusYWfbkqRSUL_lj2YBrorvRWA&dib_tag=se&keywords=dupont+connector+kit&qid=1731675687&sr=8-5){:rel="nofollow"} til þess að setja tengi á víra.
 
@@ -189,7 +189,7 @@ Tevélin sem við smíðuðum í Machine Week 2023 er byggð á [Beehive axes](h
 
 Sem betur fer var ég búinn að panta Kevlar þráðinn sem við þurftum (bæði [0,6mm](https://www.mcmaster.com/8800K44/){:rel="nofollow"} og [1mm](https://www.mcmaster.com/8800K43/){:rel="nofollow"} ættu að virka og þið getið líka fundið Kevlar þráð á eBay). Fyrir Beehive axes þarf líka [þrívíddarprentarahjól sem eru með tveimur legum inni í](https://www.amazon.com/gp/product/B07KXPD6XZ/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1){:rel="nofollow"}.
 
-Til að byggja upp vélar úr nokkrum Modular Things getur komið sér vel að vera með [USB hub með aflgjafa](https://www.amazon.com/gp/product/B0797NZFYP/ref=ppx_od_dt_b_asin_title_s11?ie=UTF8&psc=1){:rel="nofollow"} og [USB framlengingarsnúrur](https://www.amazon.com/gp/product/B0871X8SXY/ref=ppx_od_dt_b_asin_title_s11?ie=UTF8&th=1){:rel="nofollow"}.
+Til að byggja upp vélar úr nokkrum Modular Things getur komið sér vel að vera með [USB hub með aflgjafa](https://www.amazon.com/gp/product/B0797NZFYP/ref=ppx_od_dt_b_asin_title_s11?ie=UTF8&psc=1){:rel="nofollow"} og [USB-framlengingarsnúrur](https://www.amazon.com/gp/product/B0871X8SXY/ref=ppx_od_dt_b_asin_title_s11?ie=UTF8&th=1){:rel="nofollow"}.
 
 Ég pantaði ýmislegt fleira fyrir Machine Week en þurfti ekki að nota það. [Þetta sett](https://www.amazon.com/gp/product/B08NZSX5FR/ref=ppx_od_dt_b_asin_title_s08?ie=UTF8&psc=1){:rel="nofollow"} bíður betri tíma. Kannski viljið þið nota það í Machine Week 2025.
 

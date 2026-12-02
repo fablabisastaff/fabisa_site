@@ -44,7 +44,7 @@ document.getElementById("demo").innerHTML = "Hello JavaScript";
 
 ![Material for MkDocs](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/assignments/images/material.png)
 
-Í stað þess að skrifa síðuna með HTML kóða þá skrifum við í Markdown, sem er einfaldara og læsilegra, og látum Material for MkDocs um að breyta Markdown skránni okkar í vel uppsett HTML skjal með innihaldinu okkar, CSS stílforskrift sem segir til um leturgerðir, liti og fleira, og JavaScript sem framkallar virkni síðunnar, eins og t.d. [leitarmöguleikann](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/){:rel="nofollow"}. Allt sjálfvirkt og án þess að við þurfum að líta undir húddið. En það er gott að vita að það má setja HTML, CSS og JavaScript kóða inn í Markdown skjölin ef maður vill sérsníða eitthvað. Til dæmis kafaði [Doddi](https://fabacademy.org/archives/2015/eu/students/gunnarsson.thorarinn_b.b/index.html){:rel="nofollow"} ofan í CSS kóðann á fabisa.is til að sérsníða forsíðuna.
+Í stað þess að skrifa síðuna með HTML-kóða þá skrifum við í Markdown, sem er einfaldara og læsilegra, og látum Material for MkDocs um að breyta Markdown-skránni okkar í vel uppsett HTML-skjal með innihaldinu okkar, CSS-stílforskrift sem segir til um leturgerðir, liti og fleira, og JavaScript sem framkallar virkni síðunnar, eins og t.d. [leitarmöguleikann](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/){:rel="nofollow"}. Allt sjálfvirkt og án þess að við þurfum að líta undir húddið. En það er gott að vita að það má setja HTML-, CSS- og JavaScript-kóða inn í Markdown-skjölin ef maður vill sérsníða eitthvað. Til dæmis kafaði [Doddi](https://fabacademy.org/archives/2015/eu/students/gunnarsson.thorarinn_b.b/index.html){:rel="nofollow"} ofan í CSS-kóðann á fabisa.is til að sérsníða forsíðuna.
 
 Farið eftir þessu myndbandi til að setja upp Material for MkDocs heimasíðu og birta á netinu með GitHub Pages:
 
@@ -88,11 +88,11 @@ FFMPEG [uppsetning](https://www.ffmpeg.org/){:rel="nofollow"}, [skipanir](http:/
 
 [MkDocs setup from scratch](https://fabacademy.org/2023/labs/isafjordur/students/svavar-konradsson/assignments/week01.html#mkdocs-setup-from-scratch){:rel="nofollow"}
 
-Athugið að þið getið skoðað Markdown skrána á bak við síðuna mína með því að smella á augað við hliðina á titlinum efst á síðunni:
+Athugið að þið getið skoðað Markdown-skrána á bak við síðuna mína með því að smella á augað við hliðina á titlinum efst á síðunni:
 
 ![View Page Source](images/view-source.png)
 
-Hér er Markdown skráin á bak við síðuna sem þú ert að skoða núna:
+Hér er Markdown-skráin á bak við síðuna sem þú ert að skoða núna:
 
 [Pre-Fab heimasíðugerð](https://github.com/fablabisastaff/fabisa_site/blob/main/docs/N%C3%A1msefni/Pre-Fab/1-heimasidugerd.md?plain=1){:rel="nofollow"}, [commit history](https://github.com/fablabisastaff/fabisa_site/commits/main/docs/N%C3%A1msefni/Pre-Fab/1-heimasidugerd.md){:rel="nofollow"}
 

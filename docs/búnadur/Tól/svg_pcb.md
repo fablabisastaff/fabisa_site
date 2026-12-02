@@ -1,6 +1,6 @@
 # SVG-PCB
 
-Verkfæri til að hanna prentplötur í SVG kóða sem má síðan breyta og aðlaga.
+Verkfæri til að hanna prentplötur í SVG-kóða sem má síðan breyta og aðlaga.
 
 [Hlekkur á SVG-PCB](https://leomcelroy.com/svg-pcb-website/#/home){:rel="nofollow"}
 

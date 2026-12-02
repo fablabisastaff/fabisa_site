@@ -12,13 +12,13 @@
 - Tíðnivakar
   - Analog
   - Digital
-- Avo mælar
+- Fjölsviðsmælar
 - Ampertöng
-- Lóðboltar fyrir bæði SMD og through hole íhluti.
-- Hitabyssa fyrir SMD íhluti
-- Víðsjá til að vinna með SMD rásir
+- Lóðboltar fyrir bæði SMD- og through-hole-íhluti.
+- Hitabyssa fyrir SMD-íhluti
+- Víðsjá til að vinna með SMD-rásir
 - Spennugjafar
-- Logic analyzer
+- Rökgreinir (logic analyzer)
 
 ## Keramikofn
 

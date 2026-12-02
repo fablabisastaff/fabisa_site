@@ -8,8 +8,8 @@ Nemendur læra á búnað eins og:
 
 
 - **Laserskera** sem er notaður til að skera og grafa í fjölbreytt efni.<br>
-- **3D prentara** til að búa til frumgerðir og hönnun.<br>
-- **CNC fræsivél** sem er notuð til að vinna með nákvæmni í stórum verkum.<br>
+- **3D-prentara** til að búa til frumgerðir og hönnun.<br>
+- **CNC-fræsivél** sem er notuð til að vinna með nákvæmni í stórum verkum.<br>
 - **Rafeindatækni** þar sem nemendur læra að hanna og búa til eigin rafrásir.<br>
 
 Markmið námsins er að efla skapandi hugsun og tækniþekkingu nemenda með því að láta þá taka virkan þátt í ferlinu frá hugmynd til framkvæmda. Verkefnin sem unnin eru í Fab Lab hjálpa nemendum að þróa verkfæraþekkingu sem nýtist þeim í framtíðarstörfum á sviði tækni, hönnunar og nýsköpunar.

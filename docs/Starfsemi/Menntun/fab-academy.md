@@ -1,4 +1,4 @@
-# Fab Akademían
+# Fab Academy
 
 ## 2025
 
@@ -19,7 +19,7 @@ Fab Academy er kennt af prófessor [Neil Gershenfeld](https://youtu.be/YDjOS0VHE
 
 ## Fab Academy - Námsvikur
 
-Fab Academy er 6 mánaða alþjóðlegt nám þar sem hver vika er tileinkuð ákveðinni tækni eða framleiðsluferli. Nemendur fá verkefni sem þau útfæra í hverri viku, þar sem þau læra að nota stafræna framleiðslutækni og þróa eigin frumgerðir. Námskeiðið skiptist í eftirfarandi vikur:
+Fab Academy er sex mánaða alþjóðlegt nám þar sem hver vika er tileinkuð ákveðinni tækni eða framleiðsluferli. Nemendur fá verkefni sem þau útfæra í hverri viku, þar sem þau læra að nota stafræna framleiðslutækni og þróa eigin frumgerðir. Námskeiðið skiptist í eftirfarandi vikur:
 
 1. Kynning og skipulag verkefna
 1. Tölvuvædd hönnun (CAD)
@@ -56,6 +56,6 @@ Nemendur Fab Academy fá mikilvæg tækifæri til að koma sér á framfæri me�
 
 <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 70.7812%;"><iframe src="https://heyzine.com/flip-book/a44f9511b6.html" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no"></iframe></div>
 
-Á hverju ári taka hundruð nemenda um allan heim þátt í Fab Academy. Árið 2023 tóku um 270 nemendur þátt í 74 Fab Lab smiðjum víða um heim, þar á meðal í Fab Lab Ísafjörður. Með alþjóðlegu neti Fab Labs, sem spanna borgir eins og Boston, Barcelona, Amsterdam og fleiri, getur þú orðið hluti af þessari spennandi þróun í stafrænni framleiðslu.
+Á hverju ári taka hundruð nemenda um allan heim þátt í Fab Academy. Árið 2023 tóku um 270 nemendur þátt í 74 Fab Lab smiðjum víða um heim, þar á meðal í Fab Lab Ísafirði. Með alþjóðlegu neti Fab Lab smiðja, sem spanna borgir eins og Boston, Barcelona, Amsterdam og fleiri, getur þú orðið hluti af þessari spennandi þróun í stafrænni framleiðslu.
 
 Nánari upplýsingar um Fab Academy má finna á [heimasíðu Fab Academy](http://fabacademy.org/){:rel="nofollow"}.

@@ -34,7 +34,7 @@ Góður staður til að setjast niður og ræða hugmyndir og verkefni yfir gó�
 
 ## Íhluta- og efnislager
 
-Við reynum eftir bestu getu að eiga efni sem erfitt er að fá annars staðar.<br> Smiðjan er vel búin SMD íhlutum til að búa til og laga rafrásir.
+Við reynum eftir bestu getu að eiga efni sem erfitt er að fá annars staðar.<br> Smiðjan er vel búin SMD-íhlutum til að búa til og laga rafrásir.
 
 ![lager](../assets/img/smidja/lager.jpg){: style="height:70%;width:70%"}
 

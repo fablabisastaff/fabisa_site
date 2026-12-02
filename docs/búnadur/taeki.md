@@ -68,7 +68,7 @@ Fræsari sker efni með snúningstönn eftir teikningu úr tölvu.
 
 </div>
 
-## 3D prentarar
+## 3D-prentarar
 
 Þrívíddarprentari byggir hlut úr plasti, eitt lag í einu, eftir þrívíddarteikningu.
 
