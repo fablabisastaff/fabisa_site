@@ -17,7 +17,7 @@ Does your fab community match the make-up of your whole community, with all neig
 
 * If yes, please join us and come share your work and methods along with others!
 * If not, come join us – and hear different ways others have been solving for inclusive Fab communities! You can do this!
-* Either way, or not exactly applicable? [Come join us](https://form.jotform.com/233204082631647){:rel="nofollow"}
+* Either way, or not exactly applicable? [Come join us](https://form.jotform.com/233204082631647)
 
 This interactive set of eight sessions builds skills, knowledge, and capability around the social systems needed to co-evolve with digital fabrication technologies.
 
@@ -32,12 +32,12 @@ This interactive set of eight sessions builds skills, knowledge, and capability 
 * Two skills deep-dive sessions later in the semester will workshop several skills areas, plus an optional open-office hours session for co-working time.
 * The final session will be a Solutionspalooza to share early solutions-in-progress and hear more details about emerging initiatives we discover along the way.
 
-If you are interested in learning more, check out our recitation from the 2023 Fab All-In Recitation from last spring: [May 2023 Fab Academy Fab All-In Recitation](https://www.youtube.com/watch?v=7f9MSwHRbUA){:rel="nofollow"}
+If you are interested in learning more, check out our recitation from the 2023 Fab All-In Recitation from last spring: [May 2023 Fab Academy Fab All-In Recitation](https://www.youtube.com/watch?v=7f9MSwHRbUA)
 
 **We request applying by January 19th, 2024! Limited scholarships are available.** _(note: if you miss the deadline, please still sign up)_
 
 
-[Join us](https://form.jotform.com/233204082631647){:rel="nofollow"}
+[Join us](https://form.jotform.com/233204082631647)
 Tuition Fee: 100USD$
 
 ___
