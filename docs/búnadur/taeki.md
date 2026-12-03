@@ -1,3 +1,7 @@
+---
+description: "Yfirlit yfir tölvustýrðar vélar í Fab Lab Ísafirði, meðal annars fræsara, laserskera, vínylskera og 3D-prentara."
+---
+
 # Tækjabúnaður
 
 Í smiðjunni eru tölvustýrðar vélar til að fræsa, skera, merkja og prenta. Hér er stutt yfirlit yfir vélarnar og til hvers þær eru notaðar. Ef þú ert ekki viss um hvaða vél hentar verkefninu þínu er alltaf hægt að spyrja starfsfólkið.

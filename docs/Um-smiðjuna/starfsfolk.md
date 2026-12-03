@@ -1,4 +1,5 @@
 ---
+description: "Starfsfólk Fab Lab Ísafjarðar, staðsetning smiðjunnar, netfang og símanúmer."
 hide:
   #- navigation
   - toc

@@ -1,4 +1,5 @@
 ---
+description: "Kynntu þér Fab Lab Ísafjörð, starfsemi smiðjunnar og hlutverk hennar í samfélaginu."
 hide:
   #- navigation
   - toc

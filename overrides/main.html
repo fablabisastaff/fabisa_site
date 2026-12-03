@@ -11,6 +11,11 @@
 {% extends "base.html" %}
 {% import "partials/fl-layout.html" as fl with context %}
 
+{% block extrahead %}
+  {{ super() }}
+  {% include "partials/fl-meta.html" %}
+{% endblock %}
+
 {% block site_nav %}
   {#- Zensical's navigation. Without a section it is only used as the
       slide-out menu (☰) on small screens. -#}

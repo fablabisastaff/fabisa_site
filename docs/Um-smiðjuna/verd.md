@@ -1,3 +1,7 @@
+---
+description: "Aðgangur að Fab Lab Ísafirði er ókeypis. Hér eru verð á helstu efnum fyrir vínylskera, laserskera, 3D-prentun og rafrásafræsingu."
+---
+
 # Verð á efni
 
 Aðgangur að Fab Lab Ísafirði er öllum að kostnaðarlausu.<br> Engin gjöld eru innheimt af notkun tölva né annarra tækja.<br>

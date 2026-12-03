@@ -1,0 +1,30 @@
+{#-
+  Link preview tags (Open Graph) for every page, included from main.html and
+  home.html. Title and description follow the page; the description is the
+  page's `description:` front matter, or else site_description in mkdocs.yml.
+-#}
+{%- if page.canonical_url == config.site_url -%}
+  {%- set fl_title = config.site_name -%}
+{%- elif page.meta and page.meta.title -%}
+  {%- set fl_title = page.meta.title -%}
+{%- else -%}
+  {%- set fl_title = (page.title or config.site_name) | striptags -%}
+{%- endif -%}
+{%- if page.meta and page.meta.description -%}
+  {%- set fl_description = page.meta.description -%}
+{%- else -%}
+  {%- set fl_description = config.site_description -%}
+{%- endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ config.site_name | e }}">
+<meta property="og:locale" content="is_IS">
+<meta property="og:title" content="{{ fl_title | e }}">
+<meta property="og:description" content="{{ fl_description | e }}">
+{% if page.canonical_url -%}
+<meta property="og:url" content="{{ page.canonical_url }}">
+{% endif -%}
+<meta property="og:image" content="{{ config.site_url }}assets/img/images/imagecopy.png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="643">
+<meta property="og:image:alt" content="Kona vinnur með handverkfæri við vinnuborð í Fab Lab Ísafjörður">
+<meta name="twitter:card" content="summary_large_image">

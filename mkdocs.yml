@@ -1,6 +1,9 @@
 site_name: Fab Lab Ísafjörður
+# Default search and link-preview description. A page can set its own with
+# `description:` in its front matter.
 site_description: >-
-  Make almost anything with us and get expert support to bring creative ideas to life in the Westfjords. visit us to innovate and collaborate!
+  Fab Lab Ísafjörður er stafræn smiðja sem er opin öllum. Þar getur þú
+  nýtt þér tækni, þekkingu og aðstöðu til að hanna og smíða nánast hvað sem er.
 site_url: https://www.fabisa.is/
 
 # Drafts ending in .mdd are kept in the repo but not published

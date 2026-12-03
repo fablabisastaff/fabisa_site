@@ -1,5 +1,6 @@
 ---
 toc: false
+description: "Kennsluefni Fab Lab Ísafjarðar fyrir grunnskóla og framhaldsskóla og efni úr undirbúningsnámskeiði fyrir Fab Academy."
 ---
 
 # Námsefni

@@ -12,14 +12,12 @@
   {#- Open Sans 600 and 800 (the theme already loads 400 and 700) -#}
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:600,800&amp;display=swap">
   <link rel="stylesheet" href="{{ 'stylesheets/landing.css' | url }}">
+  {% include "partials/fl-meta.html" %}
+{% endblock %}
 
-  <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Fab Lab Ísafjörður">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ page.canonical_url }}">
-  <meta property="og:image" content="https://fabisa.is/assets/img/images/imagecopy.png">
-  <meta property="og:description" content="Fab Lab Ísafjörður is a Fab Lab Makerspace providing tools and technologies for creative projects in the Westfjords.">
-  <meta property="og:site_name" content="Fab Lab Ísafjörður">
+{#- Search result title for the homepage (other pages: "Page - Fab Lab Ísafjörður") -#}
+{% block htmltitle %}
+  <title>{{ config.site_name }} – stafræn smiðja á Ísafirði</title>
 {% endblock %}
 
 {#- No Markdown content on the homepage -#}

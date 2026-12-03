@@ -1,5 +1,6 @@
 ---
 title: Dagatal og opið hús
+description: "Opnunartímar, dagatal og staðsetning Fab Lab Ísafjarðar. Smiðjan er opin öllum."
 hide:
   - navigation
   #- toc
