@@ -35,3 +35,5 @@ haldin ár hvert og smiðjan er til taks til
 að aðstoða skólana á svæðinu. Auk þess
 er smiðjan í góðum tengslum við
 verkefnastjóra keppninnar.
+
+Kennsluefni fyrir grunnskóla er á síðunni [Námsefni](../../Námsefni/index.md).

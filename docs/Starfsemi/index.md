@@ -11,6 +11,12 @@ hide:
 
 ---
 
+Nánar um verkefnin sem smiðjan tekur þátt í:
+
+- **Menntun:** [Grunnskólastarf](Menntun/grunskólar.md), [Framhaldsskóli](Menntun/framhaldskóli.md) og [Fab Academy](Menntun/fab-academy.md)
+- **Fyrirtæki og frumkvöðlar:** [Fyrirtæki](Fyrirtæki_frumkvöðlar/fyrirtaeki.md), [Frumkvöðlar](Fyrirtæki_frumkvöðlar/frumkvodlar.md) og [DistInc](Fyrirtæki_frumkvöðlar/distinc.md)
+- **Samfélag:** [Reddingarkaffi](Samfélag/reddingar-kaffi.md), [Fab All-In](Samfélag/fab-all-in.md) og [Precious Plastic](Samfélag/precious-plastic.md)
+
 Smiðjan heldur upp og tekur þátt í ýmsum verkefnum sem tengjast öll kjarnastarfsemi smiðjunnar sem snýst um að vinna með menntun, atvinnulífinu og samfélagi til að búa til öflugan vettvang sköpunar og leiða saman einstaklinga, fyrirtæki og tengja saman ýmis verkefni.
 
 ---
@@ -38,6 +44,5 @@ Smiðjan heldur upp og tekur þátt í ýmsum verkefnum sem tengjast öll kjarna
 - **Sjálfbærni:** Með þátttöku í öllum þessum þremur sviðum tryggir Fab Lab langtímasjálfbærni. Menntun byggir upp framtíðarhönnuði, samstarf við atvinnulífið skapar nýsköpun og tekjur, og þátttaka í samfélaginu stuðlar að félagslegri festu.
 - **Innanfrá vöxtur:** Þetta gerir öllum, frá grunnskólanemendum til frumkvöðla kleift að njóta góðs af Fab Lab smiðjunni og stuðlar að þverfaglegu samstarfi.
 
-Hér til hliðar má finna nánari upplýsingar og þau prógrömm sem smiðjan tekur þátt í.
 
 ![hugmynd](../assets/img/diagrams/hug_hon_fra.svg)

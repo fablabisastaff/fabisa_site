@@ -26,6 +26,8 @@ Samstarfið milli Menntaskólans á Ísafirði og Fab Lab Ísafjarðar stuðlar 
 
 </div>
 
+Kennsluefni fyrir framhaldsskólaáfangana er á síðunni [Námsefni](../../Námsefni/index.md).
+
 <!--## Samstaf við kennara
 
 Smiðjan er í góðri tenginu við kennara á ýmsum deildum skólan og tekið virkan þátt í að aðsoða kennara við ýmist verkefni.-->

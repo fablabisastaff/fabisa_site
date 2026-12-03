@@ -63,3 +63,5 @@ Nemendur Fab Academy fá mikilvæg tækifæri til að koma sér á framfæri me�
 Á hverju ári taka hundruð nemenda um allan heim þátt í Fab Academy. Árið 2023 tóku um 270 nemendur þátt í 74 Fab Lab smiðjum víða um heim, þar á meðal í Fab Lab Ísafirði. Með alþjóðlegu neti Fab Lab smiðja, sem spanna borgir eins og Boston, Barcelona, Amsterdam og fleiri, getur þú orðið hluti af þessari spennandi þróun í stafrænni framleiðslu.
 
 Nánari upplýsingar um Fab Academy má finna á [heimasíðu Fab Academy](https://fabacademy.org/).
+
+Ef þú ert á leið í Fab Academy getur efnið úr undirbúningsnámskeiðinu [Pre-Fab](../../Námsefni/Pre-Fab/0-yfirlit.md) hjálpað þér að komast af stað.
