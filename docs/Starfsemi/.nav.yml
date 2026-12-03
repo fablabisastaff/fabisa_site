@@ -3,3 +3,6 @@ nav:
   - Menntun
   - Fyrirtæki og frumkvöðlar: Fyrirtæki_frumkvöðlar
   - Samfélag
+  # Any page or folder not listed above, alphabetically:
+  - glob: "*"
+    ignore_no_matches: true

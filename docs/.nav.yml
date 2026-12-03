@@ -1,5 +1,8 @@
-# Order and titles of the main menu. Sub-folders are listed automatically
-# (alphabetically) unless they have their own .nav.yml file.
+# Order and titles of the main menu. This file has no "*" entry, so a new
+# page or folder directly in docs/ only gets a tab once it is listed here.
+# The .nav.yml files in sub-folders end with a "*" entry that adds any page
+# or folder not listed, alphabetically by filename. Folders without a
+# .nav.yml are listed alphabetically.
 nav:
   - index.md
   - Um smiðjuna: Um-smiðjuna

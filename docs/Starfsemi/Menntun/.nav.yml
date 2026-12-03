@@ -2,3 +2,6 @@ nav:
   - grunskólar.md
   - framhaldskóli.md
   - fab-academy.md
+  # Any page or folder not listed above, alphabetically:
+  - glob: "*"
+    ignore_no_matches: true

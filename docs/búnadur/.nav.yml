@@ -4,3 +4,6 @@ nav:
   - hugbunadur.md
   - verkbunadur.md
   - Tól
+  # Any page or folder not listed above, alphabetically:
+  - glob: "*"
+    ignore_no_matches: true

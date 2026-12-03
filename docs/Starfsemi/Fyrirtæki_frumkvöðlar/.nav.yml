@@ -2,3 +2,6 @@ nav:
   - fyrirtaeki.md
   - frumkvodlar.md
   - distinc.md
+  # Any page or folder not listed above, alphabetically:
+  - glob: "*"
+    ignore_no_matches: true
