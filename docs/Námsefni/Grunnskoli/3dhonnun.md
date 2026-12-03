@@ -26,7 +26,7 @@ Námsefni til að læra að búa til hluti í þrívídd.
 *Forrit: Tinkercad*
 
 [Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_4f3692ae43024cd99292e08471e86959.pdf)
-![hafey bækur](https://www.fabmennt.com/_files/ugd/0ebced_4f3692ae43024cd99292e08471e86959.pdf){ type=application/pdf style="min-height:600px;width:100%" }
+![Smíðum kofa (PDF)](https://www.fabmennt.com/_files/ugd/0ebced_4f3692ae43024cd99292e08471e86959.pdf){ type=application/pdf style="min-height:600px;width:100%" }
 
 ## Nafnspjald
 
@@ -34,7 +34,7 @@ Námsefni til að læra að búa til hluti í þrívídd.
 *Forrit: Tinkercad*
 
 [Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_ed4f89c4f7bf41b88091345abd7e6d4f.pdf)
-![hafey bækur](https://www.fabmennt.com/_files/ugd/0ebced_ed4f89c4f7bf41b88091345abd7e6d4f.pdf){ type=application/pdf style="min-height:600px;width:100%" }
+![Nafnspjald (PDF)](https://www.fabmennt.com/_files/ugd/0ebced_ed4f89c4f7bf41b88091345abd7e6d4f.pdf){ type=application/pdf style="min-height:600px;width:100%" }
 
 ## Standur
 
@@ -42,7 +42,7 @@ Námsefni til að læra að búa til hluti í þrívídd.
 *Forrit: Tinkercad*
 
 [Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_9033b3fd8fd74730a93cbc5dda615108.pdf)
-![hafey bækur](https://www.fabmennt.com/_files/ugd/0ebced_9033b3fd8fd74730a93cbc5dda615108.pdf){ type=application/pdf style="min-height:600px;width:100%" }
+![Standur (PDF)](https://www.fabmennt.com/_files/ugd/0ebced_9033b3fd8fd74730a93cbc5dda615108.pdf){ type=application/pdf style="min-height:600px;width:100%" }
 
 ## Klifrari
 
@@ -76,11 +76,11 @@ Hér eru leiðbeiningar til að 3D-prenta hlutina þegar þeir eru tilbúnir.
 ### Leiðbeiningar Cura
 
 [Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_00c85e4a7034476fb513430d0cc33b9e.pdf)
-![hafey bækur](https://www.fabmennt.com/_files/ugd/0ebced_00c85e4a7034476fb513430d0cc33b9e.pdf){ type=application/pdf style="min-height:600px;width:100%" }
+![Leiðbeiningar Cura (PDF)](https://www.fabmennt.com/_files/ugd/0ebced_00c85e4a7034476fb513430d0cc33b9e.pdf){ type=application/pdf style="min-height:600px;width:100%" }
 
 
 ### Leiðbeiningar Prusa
 
 [Opna bók](https://www.fabmennt.com/_files/ugd/0ebced_331e1e498f3f4f6ea36190fc58ab1fb1.pdf)
-![hafey bækur](https://www.fabmennt.com/_files/ugd/0ebced_331e1e498f3f4f6ea36190fc58ab1fb1.pdf){ type=application/pdf style="min-height:600px;width:100%" }
+![Leiðbeiningar Prusa (PDF)](https://www.fabmennt.com/_files/ugd/0ebced_331e1e498f3f4f6ea36190fc58ab1fb1.pdf){ type=application/pdf style="min-height:600px;width:100%" }
 

@@ -2,7 +2,7 @@
 
 Smiðjan heldur Reddingarkaffi í samstarfi við sjálfboðaliða. Þar getur fólk komið með bilaða hluti og fengið aðstoð við að skoða, bilanagreina og gera við þá.
 
-![poster](../../assets/img/samfelag/reddingarkaffi/redding_poster.jpg)
+![Veggspjald Reddingarkaffis: teikning af fólki að gera við föt, reiðhjól og fleiri hluti](../../assets/img/samfelag/reddingarkaffi/redding_poster.jpg)
 
 
 

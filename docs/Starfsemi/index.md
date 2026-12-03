@@ -7,7 +7,7 @@ hide:
 # Kjarnastarfsemi
 
 
-![programs](../assets/img/diagrams/coreprograms.svg){ align=left }
+![Skýringarmynd: samfélag, menntun og atvinnulíf skarast. Á milli samfélags og menntunar er tengslanet, á milli samfélags og atvinnulífs frumkvöðlar, og á milli menntunar og atvinnulífs sprotafyrirtæki, ungir frumkvöðlar og framtíðarstörf.](../assets/img/diagrams/coreprograms.svg){ align=left }
 
 ---
 
@@ -45,4 +45,4 @@ Smiðjan heldur upp og tekur þátt í ýmsum verkefnum sem tengjast öll kjarna
 - **Innanfrá vöxtur:** Þetta gerir öllum, frá grunnskólanemendum til frumkvöðla kleift að njóta góðs af Fab Lab smiðjunni og stuðlar að þverfaglegu samstarfi.
 
 
-![hugmynd](../assets/img/diagrams/hug_hon_fra.svg)
+![Skýringarmynd: hugmynd, hönnun og framkvæmd skarast. Á milli hugmyndar og framkvæmdar er þróun, á milli hönnunar og framkvæmdar frumgerð, og á milli hugmyndar og hönnunar hugbúnaður. Í miðjunni er tækni.](../assets/img/diagrams/hug_hon_fra.svg)

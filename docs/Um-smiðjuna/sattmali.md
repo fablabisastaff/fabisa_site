@@ -5,7 +5,7 @@
 Fab Lab smiðjur um allan heim fylgja sáttmála sem kallast Fab charter og var búinn til 2007.<br> Allar smiðjur hafa sama vegvísi til að tryggja samræmt starf í öllum smiðjum.
 <br>Í kaffihorninu á smiðjunni má sjá sáttmálann á ýmsum tungumálum.
 
-![vantar mynd af fab charter](../assets/img/images/kaffihorn.png){: style="height:70%;width:70%"}
+![Kaffihornið í smiðjunni](../assets/img/images/kaffihorn.png){: style="height:70%;width:70%"}
 
 ## **Fab sáttmálinn - Fab charter**
 

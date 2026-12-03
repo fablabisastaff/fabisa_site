@@ -9,7 +9,7 @@ hide:
 
 ## **Fab Lab Ísafjörður**
 
-![shopbot folk](../assets/img/smida_folk/shopbot_folk.jpg){: align=left style="height:50%;width:50%"}
+![Fólk að spjalla og vinna í smiðjunni](../assets/img/smida_folk/shopbot_folk.jpg){: align=left style="height:50%;width:50%"}
 
 Fab Lab Ísafjörður hefur starfað frá 2012. Starfsfólk smiðjunnar hefur víðtæka þekkingu á nýsköpunarumhverfinu og frumgerðasmíðum. Við aðstoðum frumkvöðla, kennara og nemendur við að finna ýmsar lausnir. Á þriðjudögum og fimmtudögum er smiðjan opin hverjum sem er frá 15–19.
 
@@ -19,7 +19,7 @@ Utan þess er þó sjálfsagt að kíkja við. Fyrir stærri nýsköpunarverkefn
 
 ## **Hvað er Fab Lab?**
 
-![vetur isa](../assets/img/smidja/isafjordurvetur.jpg){: align=right style="height:50%;width:50%"}
+![Ísafjörður að vetri, séð úr lofti](../assets/img/smidja/isafjordurvetur.jpg){: align=right style="height:50%;width:50%"}
 
 Fab Lab stendur fyrir Fabrication Laboratory og á rætur sínar að rekja til námskeiðs við MIT sem heitir How to Make (Almost) Anything. Hér segir upphafsmaðurinn Neil Gershenfeld frá hugsjóninni að baki Fab Lab (pínulitli vefþjónninn sem hann talar um í byrjun heitir núna the Internet of Things og er úti um allt).
 

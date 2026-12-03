@@ -30,7 +30,7 @@ Torfnes, 400 Ísafjörður · info hjá fabisa.is · [+354 450 4408](tel:+354450
 
 
     ---
-    ![tbbg](../assets/img/images/starfsfolk/tbbg.png){ align=left }
+    ![Þórarinn Bjartur Breiðfjörð](../assets/img/images/starfsfolk/tbbg.png){ align=left }
 
 
     :fontawesome-regular-envelope: **Póstfang:** doddi hjá fabisa.is
@@ -58,7 +58,7 @@ Torfnes, 400 Ísafjörður · info hjá fabisa.is · [+354 450 4408](tel:+354450
 -   :elephant:{ .lg .middle } __Svavar Konráðsson - Verkefnastjóri__
 
     ---
-    ![sk](../assets/img/images/starfsfolk/sk.png){ align=left }
+    ![Svavar Konráðsson](../assets/img/images/starfsfolk/sk.png){ align=left }
 
 
     :fontawesome-regular-envelope: **Póstfang:** svavar hjá fabisa.is
@@ -78,9 +78,9 @@ Torfnes, 400 Ísafjörður · info hjá fabisa.is · [+354 450 4408](tel:+354450
 
     ---
 
-    ![sk hond](../assets/img/images/starfsfolk/sk1_hond.png)
-    ![3d prentari](../assets/img/images/starfsfolk/sk3_3dprentari.png)
-    ![sk hond vinna](../assets/img/images/starfsfolk/sk2_hondvinna.png)
+    ![Svavar Konráðsson með vélmennahönd í prófun](../assets/img/images/starfsfolk/sk1_hond.png)
+    ![Svavar Konráðsson við stóra 3D-prentara](../assets/img/images/starfsfolk/sk3_3dprentari.png)
+    ![Tveir menn vinna við vélmennahönd](../assets/img/images/starfsfolk/sk2_hondvinna.png)
 
 
 

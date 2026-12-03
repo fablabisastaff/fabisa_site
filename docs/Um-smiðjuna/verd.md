@@ -7,7 +7,7 @@ description: "Aðgangur að Fab Lab Ísafirði er ókeypis. Hér eru verð á he
 Aðgangur að Fab Lab Ísafirði er öllum að kostnaðarlausu.<br> Engin gjöld eru innheimt af notkun tölva né annarra tækja.<br>
 Hins vegar eru rukkuð efnisgjöld, verð á helstu hráefnum má sjá hér að neðan:
 
-![efni](../assets/img/annad/efni.jpg){: style="height:60%;width:60%"}
+![Efnisplötur í hillum, meðal annars litaðar akrýlplötur](../assets/img/annad/efni.jpg){: style="height:60%;width:60%"}
 
 ---
 
