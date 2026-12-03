@@ -54,7 +54,9 @@ extra:
   course_sections:
     - Námsefni
 
-  # Shown in the footer on every page
+  # Shown in the footer on every page. Also written out by hand in
+  # docs/dagatal.md (hours, address), docs/Um-smiðjuna/index.md (hours)
+  # and docs/Um-smiðjuna/starfsfolk.md (address, email, phone).
   contact:
     address: Torfnes, 400 Ísafjörður
     location_note: Í húsnæði Menntaskólans á Ísafirði
