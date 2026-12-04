@@ -160,8 +160,6 @@ Hér eru örstutt myndbönd sem fara yfir Inkscape verkfæri á ofurhraða. Þi�
 
 [Sunburst](https://youtube.com/shorts/w9TJbzb1QaE?si=MVPyLAdqKGhxyWuE)
 
-[3D cubes](https://youtube.com/shorts/mRVhNyXCDUQ?si=KCQneC4g3Fjd_wfu)
-
 [How to round corners](https://youtu.be/WX65w47BmSA?si=EYEa0cCDWuW3X6d-)
 
 [Smooth paths after drawing](https://www.youtube.com/watch?v=EFHLF1hcrjg)

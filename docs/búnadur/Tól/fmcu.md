@@ -4,6 +4,6 @@ FMCU er viðmót sem sýnir smiðjur sem eru virkar. Verkefnið er í vinnslu og
 
 [Hlekkur á FMCU-kortið](https://fmcu.fablabs.io/)
 
-![FMCU](https://pub.fabcloud.io/project/bootcamp-2023/fmcu/images/fmcu_cover.png)
+![FMCU-kortið sýnir tengingar milli Fab Lab smiðja um allan heim](../../assets/img/annad/fmcu_cover.png)
 
 [Meira um verkefnið](https://pub.fabcloud.io/project/bootcamp-2023/fmcu/)
