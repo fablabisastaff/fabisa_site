@@ -5,6 +5,21 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 */
 
+  /* The sticky header is 3rem tall on small screens. From 76.25em up it is
+     3.7rem, with the 2.4rem + 1px tab bar below it (.md-header__inner and
+     .md-tabs in site.css). Update these values if the header changes. */
+  html {
+    --fl-header: 3rem;
+    --fl-tabs: 0px;
+  }
+
+  @media screen and (min-width: 76.25em) {
+    html {
+      --fl-header: 3.7rem;
+      --fl-tabs: calc(2.4rem + 1px);
+    }
+  }
+
   /* Keep the homepage content light in both colour schemes. */
   #page-wrapper {
     --fl-bg: #f8f7f3;
@@ -48,8 +63,10 @@
 			flex-direction: column;
 			justify-content: center;
 			cursor: default;
-			height: 100vh;
-			min-height: 35em;
+			/* Header + tabs + banner fill one screen, and the banner grows if its
+			   content needs more. svh ignores the mobile address bar. */
+			min-height: calc(100vh - var(--fl-header) - var(--fl-tabs));
+			min-height: calc(100svh - var(--fl-header) - var(--fl-tabs));
 			overflow: hidden;
 			position: relative;
 			text-align: center;
@@ -90,40 +107,6 @@
 					right: 0;
 				}
 
-			#page-wrapper #banner .more {
-				transform: translateY(0);
-				border: none;
-				bottom: 0;
-				color: inherit;
-				font-size: 0.8em;
-				height: 8.5em;
-				left: 50%;
-				letter-spacing: 0.225em;
-				margin-left: -8.5em;
-				opacity: 1;
-				padding-left: 0.225em;
-				position: absolute;
-				text-align: center;
-				text-transform: uppercase;
-				width: 16em;
-				z-index: 1;
-			}
-
-				#page-wrapper #banner .more:after {
-					background-image: url("../assets/img/images/arrow.svg");
-					background-position: center;
-					background-repeat: no-repeat;
-					background-size: contain;
-					bottom: 10em;
-					content: '';
-					display: block;
-					height: 1.5em;
-					left: 50%;
-					margin: 0 0 0 -0.75em;
-					position: absolute;
-					width: 1.5em;
-				}
-
 			#page-wrapper #banner:after {
 				pointer-events: none;
 				content: '';
@@ -139,7 +122,7 @@
 
 			@media screen and (max-width: 736px) {
 				#page-wrapper #banner {
-					padding: 7em 3em 5em 3em ;
+					padding: 7em 3em 0 3em ;
 					height: auto;
 					min-height: 0;
 				}
@@ -149,10 +132,6 @@
 					}
 
 					#page-wrapper #banner br {
-						display: none;
-					}
-
-					#page-wrapper #banner .more {
 						display: none;
 					}
 			}
@@ -185,7 +164,7 @@
 				animation: fl-banner-line 0.85s ease 0.25s both;
 			}
 
-			#page-wrapper #banner .more {
+			#page-wrapper #banner .fl-next {
 				animation: fl-banner-more 0.75s ease 3.5s both;
 			}
 
@@ -193,6 +172,11 @@
 				animation: fl-banner-overlay 3s ease-in-out 0.3s both;
 			}
 		}
+
+	/* Banner text centred in the space above its arrow */
+	#page-wrapper #banner > .inner {
+		margin-top: auto;
+	}
 
 	/* Keyboard focus: a yellow ring on the dark homepage sections, where the
 	   default dark ring from site.css cannot be seen */
@@ -207,6 +191,58 @@
 	#page-wrapper .features li > a {
 		display: block;
 	}
+
+	/* Next-section arrows: <a href="#next-id" class="fl-next"> as the last
+	   element of a section. Not tied to any section id or order. The arrow
+	   is white, like the original banner arrow, and charcoal on the light
+	   style1 background, matching the headings. Its text is visible in the
+	   banner ("Lærðu meira!") and visually hidden elsewhere. The arrow
+	   brings its own bottom spacing. */
+	#page-wrapper section:has(> .fl-next) {
+		padding-bottom: 0;
+	}
+
+	/* A #link to a section stops just below the sticky header. (Set on the
+	   sections, not as scroll-padding on the page, so Page Down and Space
+	   keep their native distances.) */
+	#page-wrapper > section {
+		scroll-margin-top: var(--fl-header);
+	}
+
+	#page-wrapper .fl-next {
+		display: block;
+		position: relative;
+		width: fit-content;
+		margin: auto auto 0;  /* centred; at the bottom of the flex banner */
+		padding: 1.5em 1em 2.5em 1.225em;  /* extra left: balances letter-spacing */
+		border: 0;
+		color: inherit;
+		font-size: 0.8em;
+		letter-spacing: 0.225em;
+		line-height: 1.5;
+		text-align: center;
+		text-decoration: none;
+		text-transform: uppercase;
+	}
+
+		#page-wrapper .fl-next:after {
+			content: '';
+			display: block;
+			width: 1.5em;
+			height: 1.5em;
+			margin: 0.5em auto 0;
+			background-color: #fff;
+			-webkit-mask: url("../assets/img/images/arrow.svg") center / contain no-repeat;
+			mask: url("../assets/img/images/arrow.svg") center / contain no-repeat;
+		}
+
+		#page-wrapper .style1 .fl-next:after {
+			background-color: var(--fl-charcoal);
+		}
+
+		#page-wrapper .fl-next:focus-visible {
+			outline-color: currentColor;
+		}
 
 	/* Wrapper */
 
