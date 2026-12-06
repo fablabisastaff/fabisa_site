@@ -934,6 +934,125 @@
   height: 100%;
 }
 
+/* Screen-sized sections (issue #35)
+   On landscape screens from 981px wide, sections marked fl-screen are at
+   least one screen tall below the sticky header, so arriving with an arrow
+   shows the whole section and nothing else. The content is centred as a
+   group, with the arrow at the bottom, in the same place as in the banner.
+   Taller content still makes a section grow. Smaller and portrait screens
+   keep the normal flowing layout above. */
+
+@media screen and (min-width: 981px) and (orientation: landscape) {
+
+	#page-wrapper {
+		--fl-screen: calc(100vh - var(--fl-header));
+	}
+
+	@supports (height: 100svh) {
+		#page-wrapper {
+			--fl-screen: calc(100svh - var(--fl-header));
+		}
+	}
+
+	#page-wrapper .fl-screen {
+		display: flex;
+		flex-direction: column;
+		min-height: var(--fl-screen);
+		padding-top: 2em;
+		padding-bottom: 2em;  /* 0 when the section ends with an arrow */
+	}
+
+		/* Centre the content between the top and the arrow (or the bottom) */
+		#page-wrapper .fl-screen > :first-child {
+			margin-top: auto;
+		}
+
+		#page-wrapper .fl-screen > :last-child:not(.fl-next) {
+			margin-bottom: auto;
+		}
+
+	/* Who we support: three equal rows sharing the screen above the arrow.
+	   The photos fill their row and are cropped, not stretched. Each photo's
+	   focal point is set with object-position in home.html. The photo is at
+	   most about 2.2 times as wide as the row is tall, so wide screens do not
+	   crop it to a thin strip (4.8em = height of the arrow link). */
+	#page-wrapper .fl-screen > .spotlight {
+		flex: 1 1 0;
+		--fl-row: calc((var(--fl-screen) - 4.8em) / 3);
+	}
+
+		#page-wrapper .fl-screen > .spotlight .image {
+			flex: none;
+			align-self: stretch;
+			width: min(40%, var(--fl-row) * 2.2);
+		}
+
+		#page-wrapper .fl-screen > .spotlight .image img {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+
+		#page-wrapper .fl-screen > .spotlight .content {
+			flex: 1;
+			width: auto;
+			padding: 1.5em 4em;
+		}
+
+			#page-wrapper .fl-screen > .spotlight .content > :last-child {
+				margin-bottom: 0;
+			}
+
+	/* Questions and further exploration: three columns of cards in a wider
+	   area, with less padding, so the heading and all six cards fit on one
+	   screen */
+	#page-wrapper .fl-screen > .inner:has(> .features) {
+		width: min(90%, 75em);
+	}
+
+	#page-wrapper .fl-screen > .inner:has(> .features) > header.major {
+		margin-bottom: 2em;
+	}
+
+	#page-wrapper .fl-screen .features {
+		margin: 0;
+	}
+
+	#page-wrapper .fl-screen .features li {
+		width: 33.333%;
+		padding: 1.75em 1.5em 1.5em 4em;
+	}
+
+		#page-wrapper .fl-screen .features li h3 {
+			margin-bottom: 0.5em;
+		}
+
+		#page-wrapper .fl-screen .features li p {
+			margin-bottom: 0;
+		}
+
+		#page-wrapper .fl-screen .features li > svg {
+			left: 1em;
+			top: 1.55em;
+		}
+
+		/* Rounded outer corners for three columns instead of two */
+		#page-wrapper .fl-screen .features li:nth-child(2),
+		#page-wrapper .fl-screen .features li:nth-last-child(2) {
+			border-radius: 0;
+		}
+
+		#page-wrapper .fl-screen .features li:nth-child(3) {
+			border-top-right-radius: 3px;
+		}
+
+		#page-wrapper .fl-screen .features li:nth-last-child(3) {
+			border-bottom-left-radius: 3px;
+		}
+}
+
 /* Homepage layout outside the wrapper (this file only loads on the homepage) */
 
 .md-main__inner {
